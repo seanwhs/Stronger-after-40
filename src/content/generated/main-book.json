@@ -1,0 +1,3052 @@
+{
+ "id": "main-book",
+ "title": "Stronger After 40 — The Complete No-Gym Edition",
+ "chapters": [
+  {
+   "id": "front",
+   "title": "Front matter",
+   "blocks": [
+    {
+     "type": "table",
+     "rows": [
+      [
+       "S T R O N G E R A F T E R 4 0The Complete No-GymEditionStrength, Mobility, Cardio, Flow & Combat — plus the Singapore Free-Fitness PlaybookSean Wong — Enterprise Architect · ACTA-Certified Technical TrainerDraft EditionZero equipment required: a chair, a wall, and a patch of floorStronger After 40 Series Draft Edition"
+      ]
+     ]
+    },
+    {
+     "type": "image",
+     "src": "/content/books/html/img/main-book-fig01.png",
+     "alt": ""
+    },
+    {
+     "type": "paragraph",
+     "text": "<em>Coach Kai and Mei welcome you to your strongest decades. Every workout in this book needs a chair, a wall, and a patch of floor.</em>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "About This Draft Edition"
+    },
+    {
+     "type": "paragraph",
+     "text": "This is a <strong>Draft Edition</strong>. The words, workouts, numbers and code listings inside are complete and usable today, and they are also still being polished: page breaks may shift, a figure may be redrawn, a cue may be sharpened. Nothing in this draft is unfinished — but everything in it is alive. Treat the book the way it asks you to treat training: as a practice you revisit, not a monument you worship."
+    },
+    {
+     "type": "paragraph",
+     "text": "The book is one part of a small learning ecosystem. A companion workbook turns each chapter into guided labs with full answer keys; a multi-part engineering tutorial series rebuilds the book's training rules as a TypeScript toolkit; and an interactive website hosts everything, including a 3D training game that lets you feel the tempo rules from Chapter 2 in your fingertips. You can use the book alone — it is complete — but the ecosystem exists because skills stick better when you read them, write them, and move them."
+    },
+    {
+     "type": "paragraph",
+     "text": "A promise kept in every chapter: no exotic equipment, no gym membership, no six-week boot-camp fantasy. Just a chair, a wall, a patch of floor, and a plan that respects the body you have now."
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "About the Author"
+    },
+    {
+     "type": "image",
+     "src": "/content/books/html/img/main-book-fig02.png",
+     "alt": ""
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Sean Wong</strong> is an Enterprise Architect, AI-native full-stack developer, and ACTA-certified technical trainer based in Singapore. He works at the intersection of agentic AI engineering and cybersecurity operations, designing secure, AI-augmented systems for high-stakes environments: modern web ecosystems, workflow automation, and Security Operations Centre tooling. His day job is bridging business risk and engineering reality — threat models for agentic systems, least-privilege tool architectures for LLM agents, prompt-injection defences for adversarial security data, and evaluation harnesses that catch model drift before it reaches an analyst's console."
+    },
+    {
+     "type": "paragraph",
+     "text": "That professional lens is exactly why this book reads the way it does. Sean trains the same way he builds resilient systems: progressive load instead of big-bang releases, guardrails instead of heroics, and honest telemetry instead of vanity metrics. Through training work in Singapore and across regulated industries, he helps engineers and technical leaders move from experimental pilots to production systems that measurably improve quality, speed up investigation, and survive audit. Stronger After 40 applies the same discipline to the one system you can never replace: your own body. The encoding of his training rules into the planner toolkit (Chapter 11 and the tutorial series) is Sean at his most characteristic — a coach who refuses to let important rules stay vague."
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "How to Use This Book"
+    },
+    {
+     "type": "paragraph",
+     "text": "Read the first two chapters to understand your body and pick a weekly rhythm. Use Chapter 3 and Chapter 6 as reference manuals — you do not memorise a library, you visit it. Follow the workout chapters for plug-and-play sessions on busy mornings, travel days and evenings. Then apply Parts III and IV to anchor nutrition, sleep, free local classes and the long game of consistency."
+    },
+    {
+     "type": "paragraph",
+     "text": "Every major concept in this book is examined with the same four questions. When you see one of these panels, slow down: the four answers together are the concept."
+    },
+    {
+     "type": "callout",
+     "title": "Key concepts",
+     "entries": [
+      {
+       "q": "What is it?",
+       "a": "A plain-English definition and a mental model you can hold in your head — jargon is defined the first time it appears."
+      },
+      {
+       "q": "Why does it matter?",
+       "a": "The real-world problem it solves, and what actually goes wrong when you skip it."
+      },
+      {
+       "q": "When do I use it — and when not?",
+       "a": "The situations where it earns its place, and the honest cases where it does not."
+      },
+      {
+       "q": "How does it work in practice?",
+       "a": "A step-by-step walkthrough with concrete numbers, cues and examples you can copy tonight."
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Three kinds of callout box appear throughout:"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>40+ Pro Tip</strong> — hard-won wisdom that saves you weeks of trial and error.",
+      "<strong>Joint-Friendly Tip</strong> — small technique adjustments that protect knees, hips, shoulders and backs.",
+      "<strong>Safety Note</strong> — the few hard stops in an otherwise flexible system."
+     ]
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "SAFETY NOTE — Read before Chapter 1This book is educational and is not a substitute for medical care. Consult a physician or physical therapist before starting or modifying exercise if you have cardiovascular conditions, dizziness, recent surgery, or persistent joint pain. Chapter 9 lists exactly when to seek professional help."
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Table of Contents</strong>"
+    },
+    {
+     "type": "paragraph",
+     "text": "About This Draft Edition"
+    },
+    {
+     "type": "paragraph",
+     "text": "About the Author 1"
+    },
+    {
+     "type": "paragraph",
+     "text": "How to Use This Book 2"
+    },
+    {
+     "type": "paragraph",
+     "text": "Chapter 1 — The Over-40 Body 4"
+    },
+    {
+     "type": "paragraph",
+     "text": "1.1 What Actually Changes (And Why That Is Good News) 4"
+    },
+    {
+     "type": "paragraph",
+     "text": "1.2 Mindset Over Muscle: Functional Longevity 5"
+    },
+    {
+     "type": "paragraph",
+     "text": "1.3 Joint Care and the Traffic-Light Rule 5"
+    },
+    {
+     "type": "paragraph",
+     "text": "1.4 Your Zero-Gym Space: The Movement Zone 6"
+    },
+    {
+     "type": "paragraph",
+     "text": "Chapter 2 — Your Weekly Blueprint 7"
+    },
+    {
+     "type": "paragraph",
+     "text": "2.1 The Five Pillars of Movement 8"
+    },
+    {
+     "type": "paragraph",
+     "text": "2.2 The Four Scheduling Rules 8"
+    },
+    {
+     "type": "paragraph",
+     "text": "2.3 The Beginner Week 9"
+    },
+    {
+     "type": "paragraph",
+     "text": "2.4 The Intermediate Week 10"
+    },
+    {
+     "type": "paragraph",
+     "text": "2.5 Building Your Own Week 11"
+    },
+    {
+     "type": "paragraph",
+     "text": "2.6 Progressing Without Heavy Weights 11"
+    },
+    {
+     "type": "paragraph",
+     "text": "Chapter 3 — The At-Home Exercise Library 12"
+    },
+    {
+     "type": "paragraph",
+     "text": "3.1 How to Read an Exercise Entry 13"
+    },
+    {
+     "type": "paragraph",
+     "text": "3.2 The Strength Six 13"
+    },
+    {
+     "type": "paragraph",
+     "text": "1 · Chair-to-Stand (Box Squat) — quads, glutes, core 13"
+    },
+    {
+     "type": "paragraph",
+     "text": "2 · Incline Wall / Counter Push-Up — chest, shoulders, triceps, core 14"
+    },
+    {
+     "type": "paragraph",
+     "text": "3 · Towel / Band Bent-Over Row — upper back, posture 16"
+    },
+    {
+     "type": "paragraph",
+     "text": "4 · Glute Bridge — glutes, hamstrings, back-safe hip extension 17"
+    },
+    {
+     "type": "paragraph",
+     "text": "5 · Dead Bug — deep core, anti-extension 18"
+    },
+    {
+     "type": "paragraph",
+     "text": "6 · Assisted Split Squat — leg strength, hip-flexor length, balance 19"
+    },
+    {
+     "type": "paragraph",
+     "text": "3.3 Low-Impact Cardio Five 21"
+    },
+    {
+     "type": "paragraph",
+     "text": "3.4 Balance & Mobility Essentials 21"
+    },
+    {
+     "type": "paragraph",
+     "text": "Chapter 4 — Ready-to-Use Workouts 23"
+    },
+    {
+     "type": "paragraph",
+     "text": "4.1 The Anatomy of Every Session 23"
+    },
+    {
+     "type": "paragraph",
+     "text": "4.2 15-Minute Morning Mobility & Wake-Up Flow 24"
+    },
+    {
+     "type": "paragraph",
+     "text": "4.3 30-Minute Full-Body Strength Blueprint 25"
+    },
+    {
+     "type": "paragraph",
+     "text": "4.4 20-Minute Low-Impact Cardio Circuit 26"
+    },
+    {
+     "type": "paragraph",
+     "text": "4.5 20-Minute Stress-Busting Kickboxing Flow 26"
+    },
+    {
+     "type": "paragraph",
+     "text": "4.6 20-Minute Mobility & Restore Yoga Flow 27"
+    },
+    {
+     "type": "paragraph",
+     "text": "4.7 20-Minute Walk-to-Jog Foundation 27"
+    },
+    {
+     "type": "paragraph",
+     "text": "4.8 18-Minute Zero-Jump HIIT Circuit 27"
+    },
+    {
+     "type": "paragraph",
+     "text": "4.9 The 10-Minute Busy Day Minimum 28"
+    },
+    {
+     "type": "paragraph",
+     "text": "4.10 15-Minute Evening De-Stress Stretch 28"
+    },
+    {
+     "type": "paragraph",
+     "text": "Chapter 5 — The Hybrid 40+ Engine 29"
+    },
+    {
+     "type": "paragraph",
+     "text": "5.1 The Impact Ladder 30"
+    },
+    {
+     "type": "paragraph",
+     "text": "5.2 The Talk Test 30"
+    },
+    {
+     "type": "paragraph",
+     "text": "5.3 The 80/20 Rule 31"
+    },
+    {
+     "type": "paragraph",
+     "text": "Chapter 6 — The Five-Discipline Movement Library 32"
+    },
+    {
+     "type": "paragraph",
+     "text": "6.1 Walking — Brisk Posture Walk (Zone 2 Base) 32"
+    },
+    {
+     "type": "paragraph",
+     "text": "6.2 Jogging — Soft-Landing Cadence Jog 33"
+    },
+    {
+     "type": "paragraph",
+     "text": "6.3 HIIT — Three Grounded Power Moves 34"
+    },
+    {
+     "type": "paragraph",
+     "text": "6.4 Yoga — Three Anchor Poses 34"
+    },
+    {
+     "type": "paragraph",
+     "text": "6.5 Kickboxing — The Three-Strike Vocabulary 35"
+    },
+    {
+     "type": "paragraph",
+     "text": "Chapter 7 — Protein-First Nutrition 36"
+    },
+    {
+     "type": "paragraph",
+     "text": "7.1 Why Protein Needs Rise After 40 37"
+    },
+    {
+     "type": "paragraph",
+     "text": "7.2 Calculating Your Daily Target 37"
+    },
+    {
+     "type": "paragraph",
+     "text": "7.3 Portioning Without Tracking: The Hand Method 38"
+    },
+    {
+     "type": "paragraph",
+     "text": "7.4 A Week of Protein-Forward Meals 39"
+    },
+    {
+     "type": "paragraph",
+     "text": "Chapter 8 — The Secret Weapons: Sleep & Hydration 40"
+    },
+    {
+     "type": "paragraph",
+     "text": "8.1 The Sleep Hygiene Checklist 40"
+    },
+    {
+     "type": "paragraph",
+     "text": "8.2 Hydration: The Joint & Energy Multiplier 41"
+    },
+    {
+     "type": "paragraph",
+     "text": "Chapter 9 — Staying Consistent for Life 43"
+    },
+    {
+     "type": "paragraph",
+     "text": "9.1 The Plateau Diagnostic 43"
+    },
+    {
+     "type": "paragraph",
+     "text": "9.2 Travel & Busy Seasons 44"
+    },
+    {
+     "type": "paragraph",
+     "text": "9.3 Setbacks, Soreness & the Never-Miss-Twice Rule 44"
+    },
+    {
+     "type": "paragraph",
+     "text": "Chapter 10 — HPB MOVE IT: Your Free Group-Fitness Layer 46"
+    },
+    {
+     "type": "paragraph",
+     "text": "10.1 Fitting MOVE IT Into This Book's System 47"
+    },
+    {
+     "type": "paragraph",
+     "text": "Chapter 11 — The Planner Toolkit 49"
+    },
+    {
+     "type": "paragraph",
+     "text": "11.1 The Data Model 50"
+    },
+    {
+     "type": "paragraph",
+     "text": "11.2 The Validator: The Book's Rules as Code 51"
+    },
+    {
+     "type": "paragraph",
+     "text": "11.3 Where the Rest of the Ecosystem Lives 51"
+    },
+    {
+     "type": "paragraph",
+     "text": "Appendix A — Quick-Reference Exercise Index 53"
+    },
+    {
+     "type": "paragraph",
+     "text": "Appendix B — 4-Week Progressive Plan Tracker 53"
+    },
+    {
+     "type": "paragraph",
+     "text": "Appendix C — Protein Quick-Reference 54"
+    },
+    {
+     "type": "paragraph",
+     "text": "Appendix D — Glossary 54"
+    },
+    {
+     "type": "paragraph",
+     "text": "<em>Note: This Table of Contents is generated via field codes. To ensure page number accuracy after editing, right-click the TOC and select Update Field.</em>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>PART I</strong>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Strength & Longevity</strong>"
+    },
+    {
+     "type": "paragraph",
+     "text": "Why the 40+ body responds to training better than you have been told, and the zero-equipment strength system that rebuilds it. Three chapters: the physiology that actually changes, the weekly blueprint that organises it, and the movement library that delivers it."
+    },
+    {
+     "type": "image",
+     "src": "/content/books/html/img/main-book-fig03.png",
+     "alt": ""
+    }
+   ]
+  },
+  {
+   "id": "ch-01",
+   "title": "Chapter 1 — The Over-40 Body",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "You have probably heard two contradictory messages about training after 40. One says you are past your prime: joints are supposed to ache, metabolism is permanently broken, muscle loss is inevitable. The other demands punishing 5:00 a.m. boot camps and heavy barbell personal records. Both are wrong, and both are expensive — the first costs you capability, the second costs you knees. This chapter replaces both stories with a mechanic's tour of what actually changes after 40, and why each change responds to training at any age."
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "1.1 What Actually Changes (And Why That Is Good News)"
+    },
+    {
+     "type": "paragraph",
+     "text": "Three biological shifts quietly shape how a 45-year-old feels after a weekend of yard work. None of them is a life sentence; all of them respond to the right stimulus. Understanding them changes how you train, because each one rewards a different kind of effort."
+    },
+    {
+     "type": "callout",
+     "title": "Key concepts",
+     "entries": [
+      {
+       "q": "What is it?",
+       "a": "Sarcopenia is gradual, age-related muscle loss. Without resistance stimulus, adults lose roughly 3-8 percent of muscle mass per decade after 30, and the rate accelerates later in life. Muscle is metabolically active tissue that protects your joints, so losing it makes everyday life feel heavier and blood-sugar control harder."
+      },
+      {
+       "q": "Why does it matter?",
+       "a": "Left alone, sarcopenia is the quiet engine behind the classic over-40 slide: groceries feel heavier, stairs feel taller, and a small stumble becomes a big deal. The good news is that muscle tissue responds to mechanical tension at any age — adults in their 50s, 60s, 70s and 80s routinely regain strength, bone density and balance when given a smart plan."
+      },
+      {
+       "q": "When do I use it — and when not?",
+       "a": "The sarcopenia argument applies to every reader from 35 upward; it becomes urgent once you notice activities you could always do starting to feel expensive. It is never the wrong time to start — but the earlier you start, the more muscle you get to keep."
+      },
+      {
+       "q": "How does it work in practice?",
+       "a": "Apply repeated mechanical tension: the six strength patterns of Chapter 3, two to three non-consecutive days per week, with slow controlled lowering (3-4 seconds down) and honest effort near the end of each set. Track capability markers, not just weight — carrying all the grocery bags in one trip is a sarcopenia test you can take every week."
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "The second shift is <strong>anabolic resistance</strong>: after 40, your muscles become slightly less sensitive to small doses of protein and mild training signals. The fix is not panic and not megadoses; it is intentional strength work plus a slightly larger per-meal protein serving — 25 to 40 grams, three to four times a day, as Chapter 7 details. Think of it as your muscles turning up the volume knob they need to hear the message."
+    },
+    {
+     "type": "paragraph",
+     "text": "The third shift is in <strong>connective tissue and recovery dynamics</strong>. Tendons remodel more slowly than the muscle bellies they attach to, synovial fluid (the joints' built-in lubricant) decreases with age, and sleep architecture becomes lighter. This is why random all-out workouts create two days of inflammation without lasting adaptation, while repeatable, controlled tension builds resilience. The old coaching phrase motion is lotion is literally true: moving joints through their range of motion stimulates the production and circulation of synovial fluid, which is why daily mobility is a pillar in Chapter 2 and not an optional extra."
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "40+ PRO TIPMeasure success by capability and recovery, not just the scale. Carrying groceries upstairs without getting winded, sleeping through the night, and waking up with flexible hips are elite biomarkers — and none of them shows up on a bathroom scale."
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "1.2 Mindset Over Muscle: Functional Longevity"
+    },
+    {
+     "type": "paragraph",
+     "text": "Train for what your body does, not only for how it looks. Aesthetics follow function anyway — muscle shape is the receipt your training prints — but the functional frame changes which exercises you pick and whether you keep training in year three. Compare the two framings below and notice which column makes you want to train tonight."
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Table 1.1 — The framing that keeps you training</strong>"
+    },
+    {
+     "type": "callout",
+     "title": "Key concepts",
+     "entries": [
+      {
+       "q": "Aesthetic framing",
+       "a": "Functional framing"
+      },
+      {
+       "q": "I want six-pack abs.",
+       "a": "I want to pick up my grandchild without throwing out my back."
+      },
+      {
+       "q": "I want big biceps.",
+       "a": "I want to carry all the grocery bags in one trip."
+      },
+      {
+       "q": "I want to look fit at the beach.",
+       "a": "I want to catch myself when I trip, and get off the floor smoothly."
+      },
+      {
+       "q": "I want a lower number on the scale.",
+       "a": "I want to sleep through the night and wake with flexible hips."
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "1.3 Joint Care and the Traffic-Light Rule"
+    },
+    {
+     "type": "paragraph",
+     "text": "Joint-friendly training is not about avoiding effort — it is about telling the difference between productive effort and a warning light. Every sensation you will ever feel mid-exercise sorts cleanly into three colours, and the rule is to act on the colour, not on your ego."
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Table 1.2 — The traffic-light system for joint signals</strong>"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Light",
+       "What it feels like",
+       "What you do"
+      ],
+      [
+       "Green",
+       "Muscle burn, deep stretch, steady breathing effort, mild next-day stiffness that eases as you move.",
+       "Continue. This is adaptation happening."
+      ],
+      [
+       "Yellow",
+       "Tightness or pinching at the end of a range of motion; a joint that feels dry or grumpy.",
+       "Reduce range, slow the tempo, or switch to the exercise's regression. Reassess next session."
+      ],
+      [
+       "Red",
+       "Sharp, catching, radiating, or swelling joint pain — pain that makes you wince or change your walk.",
+       "Stop that movement immediately. Persistent red lights go to a qualified clinician."
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "JOINT-FRIENDLY TIPYellow lights are negotiable; red lights are not. A yellow knee today is a cue to take the regression — the wall push-up instead of the floor, the higher chair, the shorter step. Nobody ever regretted choosing the safer version."
+      ]
+     ]
+    },
+    {
+     "type": "image",
+     "src": "/content/books/html/img/main-book-fig04.png",
+     "alt": ""
+    },
+    {
+     "type": "paragraph",
+     "text": "<em>Kiko the trainee learns the traffic-light rule the easy way. (Comic 1 of the website library.)</em>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "1.4 Your Zero-Gym Space: The Movement Zone"
+    },
+    {
+     "type": "paragraph",
+     "text": "You need a <strong>Movement Zone</strong>: roughly a 6-by-6-foot (about 2-by-2-metre) patch of clear floor, plus a few everyday objects. That is the entire capital investment of this system. Choose a spot you walk past daily — visibility beats perfection, because a corner you never enter is equipment you never use."
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Table 1.3 — The $0 kit you already own</strong>"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Item",
+       "Used for",
+       "Safety check"
+      ],
+      [
+       "Sturdy chair (no wheels)",
+       "Chair-to-Stand, split squats, balance support, step-ups",
+       "Does not slide: test it against a wall or on non-slip flooring before loading it"
+      ],
+      [
+       "Clear wall space",
+       "Incline push-ups, wall angels, balance support",
+       "Nothing fragile within arm's reach"
+      ],
+      [
+       "Bath towel or yoga mat",
+       "Floor work: bridges, dead bugs, stretches",
+       "Non-slip on your floor; grip socks on hardwood"
+      ],
+      [
+       "Two 1-litre water bottles",
+       "Light resistance: ~2.2 lb (1 kg) each; fill with sand or rice for up to ~5 lb (2.3 kg)",
+       "Lids closed tight"
+      ],
+      [
+       "Backpack with books",
+       "Weighted squats, bridges, lunges, farmer's carries",
+       "Zipped, held by both straps"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Optional low-cost upgrades, when you want them: loop or handled resistance bands (S$10-25), a non-slip yoga mat (S$15-30), and a foam roller (S$15-25). Everything in this book works without them; the bands in particular simply make Chapter 3's row easier to load. Total spend if you buy all three: under S$80, once."
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "SAFETY NOTEBefore your first chair session, press the chair against a wall and rock it. If it slides, wobbles, or has a folding mechanism, it is a chair, not equipment. Pick another one."
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "KEY CONCEPTS — CHAPTER 1"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "<ul><li>Muscle responds to mechanical tension at any age — you are not declining, you are evolving.</li><li>Three shifts after 40: sarcopenia (3-8% muscle loss per decade without stimulus), anabolic resistance (fix with per-meal protein of 25-40 g), and slower-remodelling connective tissue (fix with controlled tempo and daily mobility).</li><li>Act on the traffic light, not your ego: green means go, yellow means regress or slow down, red means stop.</li><li>A 6-by-6-foot Movement Zone plus a chair, a wall, a towel, bottles and a backpack is the entire gym this book requires.</li></ul>"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Your action steps</strong>"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Pick your Movement Zone today and clear it: 6 by 6 feet, nothing breakable in reach.",
+      "Run the chair test: press it against a wall, rock it, sit and stand five times slowly.",
+      "Say your functional goal out loud in the second column of Table 1.1 — the version with a person in it, not a mirror.",
+      "Book two 30-minute strength slots in next week's calendar (we will fill them in Chapter 4)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ch-02",
+   "title": "Chapter 2 — Your Weekly Blueprint",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A training week is a portfolio, not a punishment. Five asset classes — strength, flexibility, balance, mobility, and everyday movement — pay different returns, and the schedule is how you rebalance them. This chapter turns the guidelines into two ready-made weeks and a template you can bend to your own life."
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "2.1 The Five Pillars of Movement"
+    },
+    {
+     "type": "callout",
+     "title": "Key concepts",
+     "entries": [
+      {
+       "q": "What is it?",
+       "a": "The five pillars are the movement equivalents of a balanced diet: Strength (lean mass, bone density, joint stability), Flexibility (resting tissue length so posture does not lock up), Balance (proprioception, ankle reflexes, fall prevention), Mobility (active, controlled range of motion in hips, shoulders and spine), and Weight Management through cardio plus NEAT — Non-Exercise Activity Thermogenesis, the walking-chore-standing movement that often burns more daily energy than your workout does."
+      },
+      {
+       "q": "Why does it matter?",
+       "a": "Pillars you skip do not disappear; they invoice you later. The lifelong jogger who skips mobility wonders why knees ache; the devoted yogi who skips strength gets winded on stairs; the HIIT enthusiast who skips recovery burns out in month three. Chapter 1's shifts — sarcopenia, drier joints, lighter sleep — are each addressed by a different pillar."
+      },
+      {
+       "q": "When do I use it — and when not?",
+       "a": "All five, every week, in small doses. None of them requires more than 30 minutes; balance work needs 2-5 minutes and mobility needs 5-15. The only pillar with a true minimum dose is strength: two non-consecutive sessions per week is the floor, not the target."
+      },
+      {
+       "q": "How does it work in practice?",
+       "a": "Chapter 3 and Chapter 6 are the pillar libraries. The weekly target table below is your portion guide, and the sample weeks in 2.3 and 2.4 show what a balanced plate looks like in real calendars."
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Table 2.1 — Evidence-based weekly targets for adults 40+</strong>"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Pillar",
+       "Weekly target",
+       "Best format after 40"
+      ],
+      [
+       "Cardio",
+       "~150 min moderate (or 75 min vigorous)",
+       "Brisk walking, cycling, incline treadmill, low-impact circuits"
+      ],
+      [
+       "Strength",
+       "2-3 non-consecutive days",
+       "Full-body: push, pull, hinge, squat, carry, core"
+      ],
+      [
+       "Balance",
+       "3+ days (2-5 min each)",
+       "Single-leg stance, tandem walk, bird-dog"
+      ],
+      [
+       "Mobility",
+       "5-15 min daily (or pre-workout)",
+       "Active spinal, hip and shoulder articulation"
+      ],
+      [
+       "Flexibility",
+       "2-4+ sessions (or post-workout)",
+       "Gentle static holds, 30-60 s, with slow breathing"
+      ],
+      [
+       "Rest & recovery",
+       "1-2 days (active or full rest)",
+       "Easy walks, mobility snacks, sleep protection"
+      ]
+     ]
+    },
+    {
+     "type": "image",
+     "src": "/content/books/html/img/main-book-fig05.png",
+     "alt": ""
+    },
+    {
+     "type": "paragraph",
+     "text": "<em>A pillar self-assessment. The dashed ring is the weekly target; the filled shape is a typical first-week honest answer. Plot yours in Workbook Lab 2.</em>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "2.2 The Four Scheduling Rules"
+    },
+    {
+     "type": "paragraph",
+     "text": "Four rules do almost all of the scheduling work. They appear again as executable code in Chapter 11 — the planner toolkit refuses to bless a week that breaks them."
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>Rule 1 — Strength days are sacred; space them.</strong> Two to three non-consecutive days. Muscles rebuild on the rest day between sessions; two consecutive strength days just stack inflammation. Mon/Thu/Sat is the classic pattern.",
+      "<strong>Rule 2 — Cardio can be daily; intensity must vary.</strong> Walk every day if you like. Hard intervals, however, never land on back-to-back days — your central nervous system needs a night between them.",
+      "<strong>Rule 3 — Balance is not optional; it is daily-ish.</strong> Three or more touches per week, 2-5 minutes each, usually bolted onto the end of a strength or walk day.",
+      "<strong>Rule 4 — Rest is training.</strong> One to two rest days per week, and never two full rest days in a row while you are strength training. Muscles grow when you rest, but the habit dies when you vanish."
+     ]
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "40+ PRO TIPNever schedule two full rest days back-to-back while strength training. Swap a strength day for a mobility day if you are fatigued — never skip two in a row. The goal is a rhythm you keep for decades, not a streak you defend for a month."
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "2.3 The Beginner Week"
+    },
+    {
+     "type": "paragraph",
+     "text": "The beginner track assumes you can commit five short appointments to yourself. Total structured time is about three hours for the week; every session has a regression in Chapter 3 if any part feels like too much on the day."
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Table 2.2 — Beginner week at a glance</strong>"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Day",
+       "Session",
+       "Minutes"
+      ],
+      [
+       "Monday",
+       "30-Min Full-Body Strength (Track A) + 10-Min Walk",
+       "40"
+      ],
+      [
+       "Tuesday",
+       "15-Min Morning Mobility + 20-Min Brisk Walk",
+       "35"
+      ],
+      [
+       "Wednesday",
+       "Active Recovery — 15-Min Evening De-Stress Stretch + easy stroll",
+       "25"
+      ],
+      [
+       "Thursday",
+       "30-Min Full-Body Strength (Track A) + 2-Min Balance drill",
+       "32"
+      ],
+      [
+       "Friday",
+       "20-Min Low-Impact Cardio Circuit (beginner pacing)",
+       "20"
+      ],
+      [
+       "Saturday",
+       "Outdoor walk or family activity + mobility",
+       "30-45"
+      ],
+      [
+       "Sunday",
+       "Full rest and reset (light stretching optional)",
+       "0"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Why it works: strength lands Monday and Thursday with a clean day between them (Rule 1); cardio appears in small daily doses instead of one heroic effort (Rule 2); balance rides along on Thursday (Rule 3); and there is exactly one full rest day (Rule 4). Wednesday's active recovery is deliberate — an evening stretch plus a stroll flushes Tuesday's stiffness without adding load."
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "2.4 The Intermediate Week"
+    },
+    {
+     "type": "paragraph",
+     "text": "The intermediate track adds a third strength day, introduces genuine intervals, and weaves the five disciplines of Part II — walking, jogging, HIIT, yoga and kickboxing — into one portfolio. It is the hybrid engine you will meet properly in Chapter 5, shown here so you can see where the blueprint leads."
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Table 2.3 — Intermediate week at a glance</strong>"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Day",
+       "Session",
+       "Minutes"
+      ],
+      [
+       "Monday",
+       "30-Min Full-Body Strength (Track B) + 15-Min Walk",
+       "45"
+      ],
+      [
+       "Tuesday",
+       "20-Min Low-Impact Cardio Circuit + 15-Min Evening Stretch",
+       "35"
+      ],
+      [
+       "Wednesday",
+       "15-Min Morning Mobility + 30-Min Brisk Walk / Cycling",
+       "45"
+      ],
+      [
+       "Thursday",
+       "30-Min Full-Body Strength (Track B) + Single-Leg Balance Finisher",
+       "35"
+      ],
+      [
+       "Friday",
+       "20-Min Joint-Friendly HIIT Intervals + Mobility",
+       "20"
+      ],
+      [
+       "Saturday",
+       "30-Min Full-Body Strength (Track B) or long hike/bike",
+       "30"
+      ],
+      [
+       "Sunday",
+       "Active recovery — 15-Min Evening Stretch + NEAT walk",
+       "25"
+      ]
+     ]
+    },
+    {
+     "type": "image",
+     "src": "/content/books/html/img/main-book-fig06.png",
+     "alt": ""
+    },
+    {
+     "type": "paragraph",
+     "text": "<em>Both weeks side by side, coloured by discipline. Coral is strength; mint is recovery work; blue is aerobic; purple is combat flow.</em>"
+    },
+    {
+     "type": "paragraph",
+     "text": "Every fourth to sixth week, run a <strong>deload</strong>: keep the schedule, cut volume 30-40 percent, and let the adaptation you have been paying for arrive. Chapter 8 shows the full deload protocol and the stress-versus-capacity picture behind it."
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "2.5 Building Your Own Week"
+    },
+    {
+     "type": "paragraph",
+     "text": "To build a custom week, protect the strength slots first (they are the hardest to move), fill cardio around them, and attach balance and mobility to routines you already have — after tooth-brushing, after lunch, during the evening news. If a day gets skipped, use the <strong>missed-day protocol</strong>: slide the session to the next day, shrink it to its 10-minute version, or let it go entirely. Never compress two workouts into one revenge session; the schedule survives a missed day, but not a heroic rescue."
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "JOINT-FRIENDLY TIPAttach new habits to existing ones. After I brush my teeth, I do two minutes of mobility. Anchoring beats willpower, and two honest minutes out-perform a planned twenty that never happens."
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "2.6 Progressing Without Heavy Weights"
+    },
+    {
+     "type": "callout",
+     "title": "Key concepts",
+     "entries": [
+      {
+       "q": "What is it?",
+       "a": "Progressive overload without iron: six levers — tempo, range of motion, leverage, unilateral work, density and added load — that make the same bodyweight exercise harder in controlled steps."
+      },
+      {
+       "q": "Why does it matter?",
+       "a": "Muscle adapts to tension, not to novelty. Without progressive overload, the same workout becomes maintenance after a few weeks, and motivation quietly dies with the progress. With it, a chair and a wall can keep you getting stronger for years."
+      },
+      {
+       "q": "When do I use it — and when not?",
+       "a": "Use the levers when every rep of your current version feels crisp — clean form, honest effort on the last two reps, no joint complaints. Never stack two levers at once; one variable per week keeps cause and effect readable."
+      },
+      {
+       "q": "How does it work in practice?",
+       "a": "Lower for 3-4 seconds (tempo). Earn deeper depth only while your back stays neutral (range). Move wall push-ups to a counter, then a coffee table, then the floor (leverage). Try single-leg bridges and split squats to expose asymmetries (unilateral). Rest 15 seconds after the last clean rep and squeeze out 2-3 more (rest-pause). Add a backpack of books or a band once form is boringly good (load)."
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "/content/books/html/img/main-book-fig07.png",
+     "alt": ""
+    },
+    {
+     "type": "paragraph",
+     "text": "<em>The staircase model: form first, then one lever per step, with a deload landing every fifth or sixth week.</em>"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "KEY CONCEPTS — CHAPTER 2"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "<ul><li>Five pillars, every week: strength, flexibility, balance, mobility, and NEAT-plus-cardio.</li><li>Four rules: space strength days, vary cardio intensity, make balance daily-ish, and never book two full rest days in a row.</li><li>The beginner week is ~3 hours total; the intermediate week adds a third strength day and true intervals.</li><li>Progress one lever at a time — tempo, range, leverage, unilateral, density, load — only when the current version is crisp.</li><li>Every fourth to sixth week, deload: same rhythm, 30-40% less volume.</li></ul>"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Your action steps</strong>"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Copy Table 2.2 into your calendar for the next two weeks, regressions allowed.",
+      "Choose your strength days so they are never adjacent, and protect them like meetings.",
+      "Pick one mobility anchor (after brushing teeth works for most people) and do it daily this week.",
+      "After two weeks, write down which lever you will pull first for your hardest exercise."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ch-03",
+   "title": "Chapter 3 — The At-Home Exercise Library",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "This is the reference manual. Every entry follows the same seven-field format — Starting Position, Execution, Breathing, Common Mistakes, Regression, Progression, and a form illustration — so that by your third lookup you know exactly where to find each answer. Read entries 1-6 fully before your first strength session; the rest you will visit as your weeks call for them."
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "3.1 How to Read an Exercise Entry"
+    },
+    {
+     "type": "callout",
+     "title": "Key concepts",
+     "entries": [
+      {
+       "q": "What is it?",
+       "a": "Each entry is a complete instruction card for one movement: where you start, how you execute, how you breathe, the mistakes that injure people, and the two neighbouring versions (easier and harder) of the same pattern."
+      },
+      {
+       "q": "Why does it matter?",
+       "a": "Most home-program injuries and drop-outs come from three fixable causes: wrong starting position, held breath, and skipping the regression. A fixed format makes all three impossible to overlook."
+      },
+      {
+       "q": "When do I use it — and when not?",
+       "a": "Read the full card the first time you try an exercise. After that, the Common Mistakes line is your pre-set checklist."
+      },
+      {
+       "q": "How does it work in practice?",
+       "a": "Regressions are not failures — they are the correct dose. If the entry says 'higher chair' and your knee complains today, the higher chair is the right exercise today."
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "3.2 The Strength Six"
+    },
+    {
+     "type": "paragraph",
+     "text": "Six movements cover the entire strength blueprint: a squat, a push, a pull, a hinge, a core brace, and a single-leg pattern. Master these six and every workout in this book is available to you forever, with zero equipment beyond the $0 kit."
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "1 · Chair-to-Stand (Box Squat) — quads, glutes, core"
+    },
+    {
+     "type": "paragraph",
+     "text": "The chair squat is the most transferable exercise in this book: it is the exact pattern of every seat you will ever rise from, for the rest of your life. It trains the legs and glutes while the chair quietly caps your depth, which makes it both the safest squat and the easiest one to progress."
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>Starting Position:</strong> Stand in front of a sturdy chair, feet hip-to-shoulder width, toes slightly turned out, arms crossed or reaching forward.",
+      "<strong>Execution:</strong> Hinge the hips back and bend the knees to lightly tap the seat — do not collapse onto it. Drive through the mid-foot to stand tall, squeezing the glutes gently at the top.",
+      "<strong>Breathing:</strong> Inhale on the descent; exhale as you stand.",
+      "<strong>Common mistakes:</strong> Knees caving inward; rounding the lower back; bouncing off the seat.",
+      "<strong>Regression:</strong> Higher chair or sofa arm; fingertips to a counter for balance; light push off the thighs.",
+      "<strong>Progression:</strong> Two-second hover above the seat, a 4-second descent, or hold a loaded backpack at the chest."
+     ]
+    },
+    {
+     "type": "image",
+     "src": "/content/books/html/img/main-book-fig08.png",
+     "alt": ""
+    },
+    {
+     "type": "paragraph",
+     "text": "<em>The halfway point of the Chair-to-Stand: hips back, chest proud, knees tracking over toes. The video version of this exact sequence lives in the website library.</em>"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "JOINT-FRIENDLY TIPImagine closing a car door with your hips. If your knees roll inward as you stand, reset your feet a touch wider and think: spread the floor."
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "2 · Incline Wall / Counter Push-Up — chest, shoulders, triceps, core"
+    },
+    {
+     "type": "paragraph",
+     "text": "The incline push-up is the whole push-up family in one: raise or lower your hands to change the load continuously, from a standing wall press to a floor push-up, without ever jumping to a version your shoulders are not ready for."
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>Starting Position:</strong> Hands shoulder-width on a wall or counter, body straight from head to heels, core braced.",
+      "<strong>Execution:</strong> Bend the elbows at roughly 45 degrees from the torso to lower the chest toward the surface; press back to straight arms without shrugging.",
+      "<strong>Breathing:</strong> Inhale lowering; exhale pressing away.",
+      "<strong>Common mistakes:</strong> Elbows flared out to 90 degrees; hips sagging; chin leading the chest.",
+      "<strong>Regression:</strong> Stand closer to the wall or raise the hand height.",
+      "<strong>Progression:</strong> Lower the surface — sofa back, coffee table — then knee push-ups, then floor."
+     ]
+    },
+    {
+     "type": "image",
+     "src": "/content/books/html/img/main-book-fig09.png",
+     "alt": ""
+    },
+    {
+     "type": "paragraph",
+     "text": "<em>Straight line from head to heels: the plank is the exercise; the press is the progress marker.</em>"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "JOINT-FRIENDLY TIPScrew your hands into the counter — fingertips pointing slightly inward, elbows at 45 degrees. Your shoulders will thank you by year ten of training."
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "3 · Towel / Band Bent-Over Row — upper back, posture"
+    },
+    {
+     "type": "paragraph",
+     "text": "Rows are the counterweight to desk life: they pull the shoulder blades back and down, reopening the chest that hours of screens close. A band under the feet or a towel looped under one foot gives you all the resistance you need."
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>Starting Position:</strong> Hinge forward at the hips to about 45 degrees with a flat back; loop a band under both feet (or anchor a sturdy towel under one foot) and grip the ends.",
+      "<strong>Execution:</strong> Pull the elbows back and slightly inward, drawing the shoulder blades together for a one-second squeeze; lower under control.",
+      "<strong>Breathing:</strong> Exhale on the pull; inhale on the return.",
+      "<strong>Common mistakes:</strong> Rounding the back; shrugging the traps to the ears; jerking the torso.",
+      "<strong>Regression:</strong> Supported single-arm row with one hand on a table or chair.",
+      "<strong>Progression:</strong> Three-second peak-contraction pause, or step back to increase band tension."
+     ]
+    },
+    {
+     "type": "image",
+     "src": "/content/books/html/img/main-book-fig10.png",
+     "alt": ""
+    },
+    {
+     "type": "paragraph",
+     "text": "<em>Flat back, elbows past the ribs, one-second squeeze between the shoulder blades.</em>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "4 · Glute Bridge — glutes, hamstrings, back-safe hip extension"
+    },
+    {
+     "type": "paragraph",
+     "text": "The glute bridge teaches the hinge pattern face-up, where the lower back cannot hide. It strengthens exactly the muscles that long sitting switches off, which makes it the single best antidote to a chair-shaped life — fitting, for a no-gym program."
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>Starting Position:</strong> On your back, knees bent, feet flat and hip-width, a hand's distance from the glutes, arms at your sides.",
+      "<strong>Execution:</strong> Brace the ribs slightly, press through the heels to lift the hips until knees, hips and shoulders form one line; lower slowly without fully resting.",
+      "<strong>Breathing:</strong> Exhale lifting; inhale lowering.",
+      "<strong>Common mistakes:</strong> Over-arching the lower back at the top; pushing through the toes (which invites hamstring cramps).",
+      "<strong>Regression:</strong> Smaller range with a two-second top squeeze.",
+      "<strong>Progression:</strong> Single-leg bridge, or a 30-second isometric hold."
+     ]
+    },
+    {
+     "type": "image",
+     "src": "/content/books/html/img/main-book-fig11.png",
+     "alt": ""
+    },
+    {
+     "type": "paragraph",
+     "text": "<em>Knees, hips and shoulders in one line — pushed up by the heels, not arched up by the back.</em>"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "JOINT-FRIENDLY TIPAt the top, ask: am I squeezing glutes or arching back? If your ribs flare toward the ceiling, lower an inch and re-squeeze. Height is not the goal; the straight line is."
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "5 · Dead Bug — deep core, anti-extension"
+    },
+    {
+     "type": "paragraph",
+     "text": "The dead bug trains the deep core to hold the spine still while the limbs move — the exact skill that protects your back when you carry groceries, lift a suitcase, or sneeze dramatically. It looks easy and is done badly everywhere; the floor is the referee."
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>Starting Position:</strong> On your back, knees over the hips at 90 degrees, arms pointing to the ceiling, lower back gently pressed to the floor.",
+      "<strong>Execution:</strong> Slowly extend the opposite arm and leg toward — not touching — the floor, ribs tucked and back flat; return and switch sides.",
+      "<strong>Breathing:</strong> Exhale slowly as the limbs extend; inhale as they return.",
+      "<strong>Common mistakes:</strong> The back arching off the floor; holding the breath; rushing the reps.",
+      "<strong>Regression:</strong> Heel slides only, or arm reaches only.",
+      "<strong>Progression:</strong> Hold a light bottle between both hands, or pause two seconds near the floor."
+     ]
+    },
+    {
+     "type": "image",
+     "src": "/content/books/html/img/main-book-fig12.png",
+     "alt": ""
+    },
+    {
+     "type": "paragraph",
+     "text": "<em>Opposite arm and leg extend while the lower back stays glued to the mat. If it lifts, shorten the reach.</em>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "6 · Assisted Split Squat — leg strength, hip-flexor length, balance"
+    },
+    {
+     "type": "paragraph",
+     "text": "The split squat is three exercises in one: leg strength on the front leg, hip-flexor length on the back leg, and balance everywhere. It is also the most honest movement in the library — asymmetries you have carried for years show up in the first three reps, which is precisely why it is worth doing."
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>Starting Position:</strong> Staggered stance — one foot forward, one back on the ball of the foot — with a light hand on a wall or chair back.",
+      "<strong>Execution:</strong> Lower straight down until both knees bend comfortably (front shin roughly vertical); push through the front foot to return.",
+      "<strong>Breathing:</strong> Inhale descending; exhale rising.",
+      "<strong>Common mistakes:</strong> Stance too narrow (you wobble); the front knee collapsing inward.",
+      "<strong>Regression:</strong> Shallow quarter-depth split squat at the countertop.",
+      "<strong>Progression:</strong> Remove the hand support, add a two-second bottom pause, or hold bottles."
+     ]
+    },
+    {
+     "type": "image",
+     "src": "/content/books/html/img/main-book-fig13.png",
+     "alt": ""
+    },
+    {
+     "type": "paragraph",
+     "text": "<em>Tall posture, front shin vertical, hips facing forward — one hand for balance only.</em>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "3.3 Low-Impact Cardio Five"
+    },
+    {
+     "type": "paragraph",
+     "text": "Five standing moves that raise the heart rate without a single jump. They are the building blocks of the 20-minute cardio circuit in Chapter 4 and the zero-jump HIIT circuit in Chapter 6. All five share one rule: one foot stays grounded, always."
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Table 3.1 — The low-impact cardio five</strong>"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Move",
+       "Execution in one line",
+       "Watch for"
+      ],
+      [
+       "Marching Knee Drives",
+       "Drive one knee to hip height while pumping the opposite arm; alternate briskly, torso tall.",
+       "Leaning back; slumping posture"
+      ],
+      [
+       "Step-Jacks",
+       "Step one foot out while sweeping the arms overhead; step back to centre; alternate sides.",
+       "Locked knees; arching the back overhead"
+      ],
+      [
+       "Low-Impact Shadow Boxing",
+       "From an athletic stance, crisp controlled jabs and crosses rotating through the hips; never snap the elbows straight.",
+       "Riding shoulders up; locked elbows"
+      ],
+      [
+       "Modified Skater Steps",
+       "Step laterally while the trailing leg sweeps behind and the opposite hand reaches toward the shin; alternate smoothly.",
+       "Lunging wide onto a locked knee"
+      ],
+      [
+       "Standing Cross-Body Crunches",
+       "Bring one elbow toward the opposite knee with a slight torso curl; alternate with control.",
+       "Yanking the neck; tilting instead of curling"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "3.4 Balance & Mobility Essentials"
+    },
+    {
+     "type": "paragraph",
+     "text": "Balance work is fall insurance, and after 40 it is the pillar with the best return per minute invested. The three drills below need two minutes and a counter. Mobility keeps joints lubricated and ranges honest; the five that follow are the daily minimum, and they flow into the 15-minute morning routine in Chapter 4."
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Table 3.2 — Balance drills (2-5 minutes)</strong>"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Drill",
+       "Execution",
+       "Progression"
+      ],
+      [
+       "Single-Leg Stance",
+       "Beside a counter, shift weight to one foot and lift the other slightly; hold 20-30 s, then switch.",
+       "One-finger touch, then no hands, then slow head turns"
+      ],
+      [
+       "Heel-to-Toe Tandem Walk",
+       "Place the right heel directly in front of the left toes; 10-15 smooth steps along a hallway line, then reverse.",
+       "Pause one second per step; eyes on the horizon, not the shoes"
+      ],
+      [
+       "Bird-Dog",
+       "From tabletop, slide the opposite arm and leg to parallel without rotating the hips; return and switch.",
+       "Three-second hold, or small circles with the raised foot"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Table 3.3 — Daily mobility five (5-15 minutes)</strong>"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Drill",
+       "Execution",
+       "Breathing cue"
+      ],
+      [
+       "Cat-Cow",
+       "From tabletop, alternate gently arching and rounding the spine, segment by segment.",
+       "One full breath per rep"
+      ],
+      [
+       "Thoracic Open-Book",
+       "Side-lying with knees stacked, sweep the top arm across the chest to open toward the far floor; return slowly.",
+       "Inhale opening, exhale returning"
+      ],
+      [
+       "90/90 Hip Switches",
+       "Sitting, windshield-wiper both knees from one 90-degree hip position to the other.",
+       "Relaxed and steady"
+      ],
+      [
+       "Wall Angels",
+       "Back to a wall, slide the arms from a W to a Y without the ribs flaring off the wall.",
+       "Exhale up, inhale down"
+      ],
+      [
+       "World's Greatest Stretch",
+       "From a shallow lunge with the back knee on a towel, rotate the opposite arm gently toward the ceiling.",
+       "Exhale into the rotation"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Two flexibility anchors close every strength session in this book: the <strong>Doorway Chest Stretch</strong> (forearms on the frame at shoulder height, lean gently, 30-45 seconds) and the <strong>Seated Figure-4</strong> (ankle over the opposite knee, hinge forward with a flat back, 30-45 seconds per side). Add the <strong>Standing Calf Stretch</strong> and <strong>Child's Pose</strong> and you have the complete cool-down library. Full instructions live in the workbook's form-check checklists."
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "KEY CONCEPTS — CHAPTER 3"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "<ul><li>Six patterns cover everything: squat, push, pull, hinge, anti-extension core, single-leg.</li><li>Every exercise has a regression and a progression — the dose is adjustable, so there is no excuse-shaped gap.</li><li>Regressions are prescriptions, not failures. Yellow-light joints get the easier version today.</li><li>One foot grounded, always, for every low-impact cardio move.</li></ul>"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Your action steps</strong>"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Run the Strength Six once this week as a rehearsal: one easy set of each, no timer.",
+      "Film yourself doing Chair-to-Stand from the side and compare with the checklist in Workbook Lab 3.",
+      "Pick your balance drill and attach it to a daily routine."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ch-04",
+   "title": "Chapter 4 — Ready-to-Use Workouts",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "A plan you do not have to think about is a plan you actually do. This chapter is the menu: ten complete sessions covering every pillar, each with warm-up, main work and cool-down, plus beginner and intermediate tracks where they differ. Choose by the time you have and the energy you woke up with — never by how guilty you feel."
+    },
+    {
+     "type": "image",
+     "src": "/content/books/html/img/main-book-fig14.png",
+     "alt": ""
+    },
+    {
+     "type": "paragraph",
+     "text": "<em>The menu rule: pick by time and energy, not guilt.</em>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Table 4.1 — Workout selection table</strong>"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "You have",
+       "You feel",
+       "Do this"
+      ],
+      [
+       "10 min",
+       "Busy but restless",
+       "4.9 — The 10-Minute Busy Day minimum dose"
+      ],
+      [
+       "15 min",
+       "Stiff, low energy",
+       "4.2 — Morning Mobility, or 4.10 — Evening De-Stress"
+      ],
+      [
+       "20 min",
+       "Energised",
+       "4.4 — Low-Impact Cardio Circuit, or 4.8 — Zero-Jump HIIT"
+      ],
+      [
+       "20 min",
+       "Stressed",
+       "4.5 — Stress-Busting Kickboxing Flow"
+      ],
+      [
+       "30 min",
+       "Strong and ready",
+       "4.3 — Full-Body Strength (your scheduled days)"
+      ],
+      [
+       "20 min",
+       "Calm, sleepless",
+       "4.6 — Mobility & Restore Yoga Flow"
+      ],
+      [
+       "20 min",
+       "Outdoorsy",
+       "4.7 — Walk-to-Jog Foundation"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "4.1 The Anatomy of Every Session"
+    },
+    {
+     "type": "paragraph",
+     "text": "Every workout in this book has the same three-part skeleton: a warm-up that raises temperature and rehearses today's patterns (3-5 minutes), a main block with a clear structure (rounds, intervals or flows), and a cool-down that returns the heart rate and restores length (3-5 minutes). The warm-up is not optional ceremony; joints lubricate and tendons stiffen-then-loosen in response to movement, so skipping it is training drier, stiffer, and weaker."
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "40+ PRO TIPIf you only have five minutes, do the warm-up. A five-minute warm-up that happens beats a thirty-minute workout that does not, and on a terrible day the warm-up alone is a legitimate session."
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "4.2 15-Minute Morning Mobility & Wake-Up Flow"
+    },
+    {
+     "type": "paragraph",
+     "text": "The wake-up flow reverses eight hours of sleep in fifteen minutes: fluid returns to the joints, the spine moves segment by segment, and the nervous system wakes gently instead of jolted. Do it before coffee, on a mat or towel, in whatever you slept in."
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Cat-Cow — 1 minute, one breath per rep",
+      "Thoracic Open-Book — 1.5 minutes per side",
+      "90/90 Hip Switches — 2 minutes",
+      "Wall Angels — 2 minutes",
+      "World's Greatest Stretch — 2 minutes total",
+      "Gentle Neck Release and Standing Calf Stretch — the remaining time"
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Finishing cue: finish taller than you started, and note which joint felt driest — that is tomorrow's five-minute focus."
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "4.3 30-Minute Full-Body Strength Blueprint"
+    },
+    {
+     "type": "paragraph",
+     "text": "This is the flagship session for your two or three strength days. It runs as a circuit — one set of each of the Strength Six, minimal rest between exercises, full rest between rounds — which keeps the heart rate modest while the muscles do the real work."
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>Warm-up (4 min):</strong> Marching Knee Drives, arm circles, five easy Chair-to-Stands.",
+      "<strong>Main circuit — 3 rounds, 45 s work / 30 s rest (~22 min):</strong> Chair-to-Stand; Incline Push-Up; Band or Towel Row; Glute Bridge; Dead Bug (alternate with Assisted Split Squat on your second strength day).",
+      "<strong>Cooldown (4 min):</strong> Doorway Chest Stretch + Seated Figure-4.",
+      "<strong>Beginner track:</strong> regressions welcome, 30 s work / 45 s rest, 2-3 rounds.",
+      "<strong>Intermediate track:</strong> progressions from 2.6, 3-second lowering phase, 3-4 rounds."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Progression rules for this session are Chapter 2's staircase: form first, then one lever at a time. When round three stops feeling honest, pull the next lever instead of adding a fourth round."
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "4.4 20-Minute Low-Impact Cardio Circuit"
+    },
+    {
+     "type": "paragraph",
+     "text": "Intervals of 40 seconds of work and 20 seconds of rest, four rounds through five moves — the low-impact five from Table 3.1. Total: twenty minutes, zero jumps, joints happy. During work intervals you should be able to speak in short sentences (the Talk Test from Chapter 5); if you cannot, slow the tempo rather than shortening the interval."
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "4.5 20-Minute Stress-Busting Kickboxing Flow"
+    },
+    {
+     "type": "paragraph",
+     "text": "Shadowboxing is the most underrated stress tool in fitness: the hips rotate, the exhales are sharp, and you cannot ruminate mid-combo. Four three-minute rounds with one minute of easy marching between them, no equipment, no opponent, all flow."
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>Round 1:</strong> Jab-cross rhythm and guard footwork (Chapter 6 teaches the stance).",
+      "<strong>Round 2:</strong> Jab-cross-front push kick (the teep).",
+      "<strong>Round 3:</strong> Lead hook and rear knee strike — switch sides halfway.",
+      "<strong>Round 4:</strong> Freestyle combos and a high-tempo punch finisher."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Warm up three minutes (marching, shoulder rolls, side steps) and close with one minute of slow breathing and shoulder stretches."
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "4.6 20-Minute Mobility & Restore Yoga Flow"
+    },
+    {
+     "type": "paragraph",
+     "text": "The recovery day flow: Downward Dog with heel pedals (1 minute), Warrior II (1 minute per side), Tree Pose (1 minute per side), then five minutes of Cat-Cow and Child's Pose transitions, closing with seated hip breathing — four-second inhales, six-second exhales — for the remaining time. This is the session for high-stress, poor-sleep days; it lowers the week's intensity average exactly as the 80/20 rule asks."
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "4.7 20-Minute Walk-to-Jog Foundation"
+    },
+    {
+     "type": "paragraph",
+     "text": "Three minutes of brisk walking with arm swings to warm up; fourteen minutes alternating one minute of soft-landing jog with two minutes of brisk walking (four to five cycles); three minutes of easy walking and a calf or Downward Dog stretch to finish. Intermediates flip the ratio to two minutes of jog, one of walk. Cadence and landing mechanics are in Chapter 6 — quiet feet first, speed later."
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "4.8 18-Minute Zero-Jump HIIT Circuit"
+    },
+    {
+     "type": "paragraph",
+     "text": "Thirty-five seconds of work, twenty-five seconds of rest, three rounds of four moves: Squat-to-Reach, High-Knee March Intervals, Elevated Mountain Climber, and fast Jab-Cross shadowboxing. Every move is powerful but grounded; the only impact is your feet meeting the floor politely. This is the 20 percent of the 80/20 week — schedule it at most twice, never on consecutive days."
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "4.9 The 10-Minute Busy Day Minimum"
+    },
+    {
+     "type": "paragraph",
+     "text": "The minimum effective dose that keeps the habit alive when life detonates your calendar: two minutes each of brisk Marching Knee Drives, Chair-to-Stands, Incline Push-Ups, Glute Bridges, and Thoracic Open-Book plus Child's Pose. Ten minutes, no changing clothes required, counts fully as a session. The backup rule from Chapter 9 starts here: every planned session has this as its fallback."
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "40+ PRO TIPDecide your fallback now, not on the day. When the 30-minute session dies at 6 a.m., the pre-decided answer is: run the 10-minute version. Decision fatigue is the real enemy of consistency."
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "4.10 15-Minute Evening De-Stress Stretch"
+    },
+    {
+     "type": "paragraph",
+     "text": "The sleep-priming session: Child's Pose with slow breathing (3 minutes), Seated Figure-4 (2.5 minutes per side), Doorway Chest Stretch (2 minutes), Standing Calf Stretch (2 minutes total), and Gentle Neck Release (3 minutes total). Pair it with the sleep hygiene checklist in Chapter 8 and you have the cheapest deep-sleep aid on the market."
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "KEY CONCEPTS — CHAPTER 4"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "<ul><li>Choose workouts by time and energy, never guilt — Table 4.1 is the menu.</li><li>Every session: warm-up, main block, cool-down. The warm-up is training, not ceremony.</li><li>The 10-minute minimum dose is the schedule's safety net; decide it in advance.</li><li>Hard circuits (HIIT, spirited kickboxing) are the week's 20 percent — never on consecutive days.</li></ul>"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Your action steps</strong>"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Schedule 4.3 on your two strength days this week.",
+      "Try one new workout from the menu on a non-strength day and note how it felt.",
+      "Write your 10-minute fallback on a sticky note inside your Movement Zone."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>PART II</strong>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Cardio, Flow & Combat</strong>"
+    },
+    {
+     "type": "paragraph",
+     "text": "Walking, jogging, HIIT, yoga and kickboxing, woven into one weekly portfolio. After 40, repetitive strain — not laziness — is the biggest threat to consistency, and variety is the defence."
+    },
+    {
+     "type": "image",
+     "src": "/content/books/html/img/main-book-fig15.png",
+     "alt": ""
+    }
+   ]
+  },
+  {
+   "id": "ch-05",
+   "title": "Chapter 5 — The Hybrid 40+ Engine",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Most adults get trapped in a single movement lane: the lifelong jogger neglects hip mobility and wonders why the knees ache; the devoted yogi feels limber but gets winded on stairs; the HIIT enthusiast pushes hard daily until cortisol and joint fatigue force a month off. The hybrid engine solves this by alternating impact, rhythm and movement planes — linear forward motion balanced by rotation, high-output spikes offset by parasympathetic recovery, and connective tissue adapting through gentle progression instead of sudden shocks."
+    },
+    {
+     "type": "callout",
+     "title": "Key concepts",
+     "entries": [
+      {
+       "q": "What is it?",
+       "a": "A weekly portfolio that treats walking and yoga as steady compound interest, and jogging, HIIT and kickboxing as high-return growth investments — five disciplines with different roles instead of one modality done to death."
+      },
+      {
+       "q": "Why does it matter?",
+       "a": "Repetitive strain replaces lack of motivation as the biggest obstacle after 40. The same foot strike, ten thousand times a week, is a load your ankles, Achilles and knees accumulate silently. Variety spreads the load, keeps the mind engaged, and makes every hard day genuinely earned."
+      },
+      {
+       "q": "When do I use it — and when not?",
+       "a": "Always — but scale the mix to your week. A brutal work month should push your portfolio toward walking and yoga; a rested holiday week can hold more intervals and combat rounds."
+      },
+      {
+       "q": "How does it work in practice?",
+       "a": "Use the five-discipline targets below as your portfolio weights, the Talk Test as your intensity thermostat, and the two hybrid schedules in Chapter 4's menu as templates."
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Table 5.1 — Five-discipline weekly guidelines (40+)</strong>"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Discipline",
+       "Weekly target",
+       "Primary benefit",
+       "Best pairing"
+      ],
+      [
+       "Walking",
+       "Daily, 20-45 min (7,000-10,000+ steps)",
+       "Aerobic base, NEAT, recovery",
+       "Pairs with anything"
+      ],
+      [
+       "Jogging",
+       "1-2 sessions, 15-30 min, walk/jog intervals welcome",
+       "Heart efficiency, bone density",
+       "Follow with a yoga stretch"
+      ],
+      [
+       "HIIT",
+       "1-2 sessions, 10-20 min total work",
+       "VO2 max, insulin sensitivity, time efficiency",
+       "Never on back-to-back days"
+      ],
+      [
+       "Yoga",
+       "2-4 sessions, 15-30 min",
+       "Mobility, balance, flexibility, sleep",
+       "Perfect on rest or post-run days"
+      ],
+      [
+       "Kickboxing",
+       "1-2 sessions, 15-25 min shadow work",
+       "Power, agility, rotational core, stress relief",
+       "Swap for a HIIT day"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "5.1 The Impact Ladder"
+    },
+    {
+     "type": "paragraph",
+     "text": "Sort every cardio choice by impact. <strong>Low impact</strong> — walking, yoga, low-impact kickboxing — keeps at least one foot grounded and is your daily volume. <strong>Moderate impact</strong> — brisk jogging, modified HIIT — applies controlled ground-reaction forces that actually stimulate bone density, and earns its 2-3 days per week with recovery days between. Sharp knee, Achilles, hip or lower-back pain on any impact drill is the red-light rule: stop the drill, switch to walking or yoga, and reassess form or footwear before it returns."
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "JOINT-FRIENDLY TIPShoes have odometers. Replace running/walking shoes every 500-800 km (300-500 miles); dead cushioning transmits impact straight to joints that this entire system is designed to protect."
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "5.2 The Talk Test"
+    },
+    {
+     "type": "callout",
+     "title": "Key concepts",
+     "entries": [
+      {
+       "q": "What is it?",
+       "a": "A zero-equipment intensity thermostat: during aerobic work, full sentences means easy, a few words at a time means moderate, and single words means vigorous."
+      },
+      {
+       "q": "Why does it matter?",
+       "a": "Heart-rate zones demand gadgets and honest maximum-heart-rate guesses you do not have. The Talk Test tracks the same physiology through the one sensor that never runs out of battery: your breath."
+      },
+      {
+       "q": "When do I use it — and when not?",
+       "a": "Use it in every aerobic block — brisk walks, jog intervals, cardio circuits. It is also the fairest way to keep the 80/20 rule honest: if your easy days fail the full-sentence test, they were never easy."
+      },
+      {
+       "q": "How does it work in practice?",
+       "a": "Mid-interval, speak a sentence aloud. Comfortable full sentences: stay here for base work. Few words per breath: moderate — the interval zone. Cannot speak: vigorous — that is your 20 percent, and tomorrow must be easy."
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "5.3 The 80/20 Rule"
+    },
+    {
+     "type": "paragraph",
+     "text": "Keep roughly 80 percent of weekly movement easy and conversational — walking, yoga, easy jogs — and only about 20 percent hard: HIIT, spirited kickboxing rounds, fast hill climbs. Most 40+ exercisers fail not from too little intensity but from too much of it packed into too few days, which is exactly the pattern the planner toolkit flags as W_TOO_MUCH_HARD in Chapter 11. Easy days make hard days work; hard days make easy days necessary."
+    },
+    {
+     "type": "image",
+     "src": "/content/books/html/img/main-book-fig16.png",
+     "alt": ""
+    },
+    {
+     "type": "paragraph",
+     "text": "<em>The 80/20 intensity split. If your week is 80 percent mint, your 20 percent coral will actually move the needle.</em>"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "KEY CONCEPTS — CHAPTER 5"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "<ul><li>Variety beats grinding one modality: alternate impact, rhythm and planes.</li><li>Walk daily; jog 1-2x; HIIT 1-2x, never consecutive; yoga 2-4x; kickboxing 1-2x.</li><li>The Talk Test is your thermostat: full sentences easy, few words moderate, no words vigorous.</li><li>80 percent easy, 20 percent hard — most 40+ programs fail from too much intensity, not too little.</li></ul>"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Your action steps</strong>"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Sort last week's cardio into the impact ladder and count hard minutes honestly.",
+      "Compute your hard share: hard minutes divided by total minutes. Above 25 percent? Convert one session to walking or yoga.",
+      "Say a sentence aloud mid-walk tomorrow — calibrate your Zone 2 by feel, not by gadget."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ch-06",
+   "title": "Chapter 6 — The Five-Discipline Movement Library",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Nine technique cards, three per high-skill discipline, in the same seven-field format as Chapter 3. Walking and jogging get posture-and-cadence cards; HIIT gets three grounded power moves; yoga gets three poses that carry most of the weekly benefit; kickboxing gets the three-strike vocabulary that powers Chapter 4's stress-busting flow."
+    },
+    {
+     "type": "image",
+     "src": "/content/books/html/img/main-book-fig17.png",
+     "alt": ""
+    },
+    {
+     "type": "paragraph",
+     "text": "<em>Mei drills the jab-cross while Coach Kai holds focus mitts — shadow version needs neither mitts nor opponent.</em>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "6.1 Walking — Brisk Posture Walk (Zone 2 Base)"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>Starting Position:</strong> Stand tall — ears over shoulders, shoulders relaxed down, gaze 10-15 feet ahead.",
+      "<strong>Execution:</strong> Land smoothly on the mid-heel, roll through the arch, push off the toes. Elbows near 90 degrees; swing the arms straight forward and back, not across the midline.",
+      "<strong>Breathing:</strong> Rhythmic nasal breathing; full sentences feel comfortable.",
+      "<strong>Common mistakes:</strong> Overstriding with a heel slam ahead of the hips; phone hunch; stiff locked elbows.",
+      "<strong>Regression:</strong> Shorter 10-minute flat strolls.",
+      "<strong>Progression:</strong> Inclines and hills, or 1-minute power-walk surges every 3 minutes."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "6.2 Jogging — Soft-Landing Cadence Jog"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>Starting Position:</strong> Upright athletic posture with a slight forward lean from the ankles — not the waist.",
+      "<strong>Execution:</strong> Short, quick, quiet steps so the feet land under your centre of mass. Hands loosely cupped as if holding potato chips; elbows about 90 degrees.",
+      "<strong>Breathing:</strong> Relaxed belly breathing; try three steps in, two steps out.",
+      "<strong>Common mistakes:</strong> Heavy heel striking; vertical bouncing; clenched fists and raised shoulders.",
+      "<strong>Regression:</strong> One minute of easy jog alternated with two minutes of brisk walking.",
+      "<strong>Progression:</strong> Continuous 20-30-minute Zone 2 jog, or gentle rolling hills."
+     ]
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "JOINT-FRIENDLY TIPQuiet feet, quick feet. If your jog is audible from the next room, you are landing hard in front of your hips — shorten the stride and let cadence rise."
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "6.3 HIIT — Three Grounded Power Moves"
+    },
+    {
+     "type": "paragraph",
+     "text": "Squat-to-Reach: hinge into a comfortable squat, then drive up explosively onto the balls of the feet while reaching overhead — no jump required, control the descent straight into the next rep. High-Knee March Intervals: drive knees rapidly to hip height with opposite-arm pumps for the work window. Elevated Mountain Climber: hands on a sturdy chair in a straight plank line, drive knees smoothly toward the chest one at a time, hips quiet. In all three: sharp exhale on effort, chest tall, and red-light pain ends the set immediately."
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "6.4 Yoga — Three Anchor Poses"
+    },
+    {
+     "type": "paragraph",
+     "text": "Downward-Facing Dog: from hands and knees, tuck toes, press hips up and back into an inverted V, knees softly bent as needed so the spine stays long; pedal the heels. Warrior II: a wide stance, front knee bent directly over the ankle, arms parallel to the floor, gaze over the front fingertips; hold 30 seconds per side. Tree Pose: weight grounded on one foot, sole of the other foot against the ankle kickstand or calf — never against the knee joint itself — palms together; hold 20-30 seconds per side. Each pose lists its own regression in the workbook checklists; the wall is always allowed."
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "6.5 Kickboxing — The Three-Strike Vocabulary"
+    },
+    {
+     "type": "paragraph",
+     "text": "Jab-Cross: from a staggered guard — hands at the cheekbones, elbows tucked, knees soft — snap the lead hand straight out and back, then rotate the rear hip and pivot the rear foot to drive the rear fist straight forward. Short sharp exhale on every punch. Front Push Kick (teep): chamber the knee toward the waist, extend the heel forward as if pushing open a heavy door, retract, and place the foot down softly. Lead Hook and Rear Knee: swing the lead arm in a tight horizontal arc with the elbow at 90 degrees, then drive the rear knee upward diagonally while pulling imaginary handles down toward the ribs. Guard returns on every strike; the non-punching hand never drops."
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "SAFETY NOTENever snap an elbow into full lockout, and never kick or punch at maximum speed toward full extension when cold. Power comes from the hips, speed arrives last, and hyperextension is a red light."
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "KEY CONCEPTS — CHAPTER 6"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "<ul><li>Walk tall with a mid-heel roll; jog quiet with quick feet under your hips.</li><li>HIIT stays grounded: squat-to-reach, high knees, elevated climbers.</li><li>Three yoga anchors cover most weekly needs: Downward Dog, Warrior II, Tree Pose.</li><li>Kickboxing power is hip rotation with a returning guard — never locked elbows.</li></ul>"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Your action steps</strong>"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Do one walk this week with deliberate posture and one without — compare the feels.",
+      "Practice the jab-cross in the mirror for three minutes; watch the guard hand.",
+      "Hold Tree Pose 20 seconds per side, kickstand version allowed, and note which hip lies about its balance."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>PART III</strong>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Fuel, Sleep & Consistency</strong>"
+    },
+    {
+     "type": "paragraph",
+     "text": "Training is the stimulus; adaptation happens around the table and in bed. Protein maths you can do in your head, sleep hygiene that actually fits a busy life, and the consistency engineering that turns a good month into a good decade."
+    },
+    {
+     "type": "image",
+     "src": "/content/books/html/img/main-book-fig18.png",
+     "alt": ""
+    }
+   ]
+  },
+  {
+   "id": "ch-07",
+   "title": "Chapter 7 — Protein-First Nutrition",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "After 40, protein stops being a bodybuilder concern and becomes a systems requirement. It is the raw material for every adaptation your training requests, the cheapest appetite regulator you own, and the direct counter to anabolic resistance. This chapter gives you a number, a method for hitting it without weighing food, and a week of meals that do the work for you."
+    },
+    {
+     "type": "image",
+     "src": "/content/books/html/img/main-book-fig19.png",
+     "alt": ""
+    },
+    {
+     "type": "paragraph",
+     "text": "<em>The advisory board: salmon, eggs and tofu. Every meal gets a protein anchor.</em>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "7.1 Why Protein Needs Rise After 40"
+    },
+    {
+     "type": "callout",
+     "title": "Key concepts",
+     "entries": [
+      {
+       "q": "What is it?",
+       "a": "Anabolic resistance means the muscle-building machinery responds less readily to small doses of amino acids than it did at 25. The practical consequence: older muscles need a stronger signal per meal — typically 25-40 grams of quality protein — to maximally switch on muscle protein synthesis."
+      },
+      {
+       "q": "Why does it matter?",
+       "a": "Undershoot protein and every hour of training pays a smaller dividend: recovery drags, strength stalls, and a calorie deficit quietly eats muscle instead of fat. Spreading 25-40 g across 3-4 meals beats cramming it into dinner, because each feeding is a separate signal."
+      },
+      {
+       "q": "When do I use it — and when not?",
+       "a": "Every day, at every meal — and with extra attention on strength days and during fat-loss phases, when muscle protection matters most."
+      },
+      {
+       "q": "How does it work in practice?",
+       "a": "Calculate your daily range (next section), divide by your meal count, and give each meal a visible protein anchor: eggs or Greek yogurt at breakfast, tuna or tofu at lunch, salmon, chicken or lentils at dinner. Jogging, HIIT and kickboxing create tissue turnover that this protein repairs — cardio does not exempt you."
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "7.2 Calculating Your Daily Target"
+    },
+    {
+     "type": "paragraph",
+     "text": "The evidence-informed range for active adults 40+ is <strong>1.2 to 1.6 grams of protein per kilogram of body weight</strong> — about 0.55 to 0.75 g per pound, adjusted toward your goal weight if you are carrying excess body fat. The quick field method: weight in pounds, divided by 2.2, times 1.4 — a midpoint estimate in grams per day."
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Table 7.1 — Daily protein targets by reference weight</strong>"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Reference weight",
+       "Practical daily target",
+       "Per-meal aim (3 meals + snack)"
+      ],
+      [
+       "130 lb (59 kg)",
+       "75-95 g",
+       "~25-30 g per meal"
+      ],
+      [
+       "160 lb (73 kg)",
+       "95-120 g",
+       "~30-35 g per meal"
+      ],
+      [
+       "190 lb (86 kg)",
+       "115-140 g",
+       "~35-45 g per meal"
+      ],
+      [
+       "220 lb (100 kg)",
+       "130-160 g",
+       "~40-50 g per meal"
+      ]
+     ]
+    },
+    {
+     "type": "image",
+     "src": "/content/books/html/img/main-book-fig20.png",
+     "alt": ""
+    },
+    {
+     "type": "paragraph",
+     "text": "<em>The same table as a picture: ranges widen with body weight; the dashed line marks the 25 g per-meal floor.</em>"
+    },
+    {
+     "type": "paragraph",
+     "text": "The maths is simple enough to encode — and in Chapter 11 it literally is code. Here is the entire calculation as the planner toolkit performs it:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "planner — protein targets (73 kg, fat-loss) typescript"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "const targets = calculateProteinTargets({ weight: 73, unit: \"kg\", goal: \"fat-loss\", mealsPerDay: 3,});// targets.minGramsPerDay = 100 (73 kg x 1.4 g/kg, rounded to 5)// targets.maxGramsPerDay = 115 (73 kg x 1.6 g/kg, rounded to 5)// targets.perMealGrams = 35 (midpoint 107.5 / 3 meals, rounded)// goal \"fat-loss\" raises the floor to 1.4 g/kg so a calorie deficit// does not eat muscle; per-meal aim stays inside the book's 25-40 g band."
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "The same result from the command line:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "terminal — planner protein console"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "$ planner protein --weight 161 --unit lb --goal fat-lossDaily protein target (fat-loss, 73.03 kg): 100-115 g per day (1.4-1.6 g/kg) ~= 35 g per meal across 3 meals * Spread protein across the day - 3-4 protein feedings beat one large dinner (anabolic resistance, Chapter 7). * In a calorie deficit, keep protein at the upper end to protect lean mass and tame rebound hunger."
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "7.3 Portioning Without Tracking: The Hand Method"
+    },
+    {
+     "type": "paragraph",
+     "text": "Your hand is a portion guide calibrated to your body size, travels everywhere, and never needs charging. Per meal: one to two palms of protein (chicken, fish, eggs, Greek yogurt, tofu, tempeh, lean meat); one to two fists of vegetables; zero to one cupped hand of smart carbs — oats, rice, potatoes, fruit, legumes — with more on HIIT and jog days and lighter on recovery days; one thumb of healthy fats — olive oil, nuts, avocado, seeds. The plate version for visual eaters: half the plate non-starchy vegetables, a quarter protein, a quarter smart carbs, plus a thumb of fats."
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "40+ PRO TIPDrink a glass of water 15 minutes before meals. Mild thirst routinely disguises itself as hunger, and the pre-meal water costs nothing and wins twice."
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "7.4 A Week of Protein-Forward Meals"
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Table 7.2 — Pick-one-per-slot meal templates</strong>"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Slot",
+       "Option A",
+       "Option B"
+      ],
+      [
+       "Breakfast",
+       "Greek yogurt bowl with berries and chia",
+       "2 whole eggs + 1/2 cup egg whites scrambled with spinach"
+      ],
+      [
+       "Lunch",
+       "Mediterranean tuna or chickpea salad wrap",
+       "Tofu and edamame grain bowl"
+      ],
+      [
+       "Dinner",
+       "Baked salmon, roasted potatoes, broccoli",
+       "Turkey or lentil chili"
+      ],
+      [
+       "Snacks",
+       "Cottage cheese; roasted chickpeas; turkey roll-ups",
+       "Edamame; a simple whey or plant shake"
+      ],
+      [
+       "Pre-workout",
+       "A banana 45-90 min before HIIT or jogging",
+       "Oats or toast with a little honey"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Two supporting habits make the protein work harder. First, pair each anchor with <strong>8-10 g of fibre</strong> per meal — vegetables, berries, beans — which steadies energy and feeds satiety. Second, avoid crash diets entirely: aggressive deficits trigger muscle loss and rebound hunger, the exact opposite of the functional-longevity goal. Protein preserves lean mass in a mild deficit and increases fullness per calorie, which is why this book is protein-first and not calorie-obsessed."
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "KEY CONCEPTS — CHAPTER 7"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "<ul><li>Target 1.2-1.6 g of protein per kg of body weight daily; quick method: lb / 2.2 x 1.4.</li><li>25-40 g per meal, 3-4 feedings a day — spreading beats cramming (anabolic resistance).</li><li>Hand method: 1-2 palms protein, 1-2 fists vegetables, 0-1 cupped hand smart carbs, 1 thumb fats.</li><li>Protein + fibre per meal tames hunger; crash diets trade muscle for short-term scale wins.</li></ul>"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Your action steps</strong>"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Compute your range with the quick method and write it inside your pantry door.",
+      "Give tomorrow's breakfast a 25-40 g protein anchor and notice how long fullness lasts.",
+      "Run the planner command for your weight and compare with your hand-method estimate."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ch-08",
+   "title": "Chapter 8 — The Secret Weapons: Sleep & Hydration",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Training breaks tissue down; sleep rebuilds it. Deep and REM sleep restore glycogen, support insulin sensitivity, release growth hormone, and regulate ghrelin and leptin — the hunger hormones that decide whether tomorrow's food choices are negotiations or battles. Chronic short sleep blunts strength gains, makes cravings louder, and drains the central nervous system so HIIT feels punishing instead of energising. Nothing else in this book has a bigger effect per hour invested."
+    },
+    {
+     "type": "image",
+     "src": "/content/books/html/img/main-book-fig21.png",
+     "alt": ""
+    },
+    {
+     "type": "paragraph",
+     "text": "<em>The overnight repair lab. The water bottle keeps watch; the phone stays outside.</em>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "8.1 The Sleep Hygiene Checklist"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Consistent wake time — within 30-60 minutes, weekends included. Wake time anchors the whole circadian rhythm; bedtime follows it.",
+      "Cool, dark bedroom — roughly 60-67 F (15-19 C), blackout curtains or an eye mask.",
+      "Caffeine cut-off 8-10 hours before bed; alcohol close to bedtime limited — it fragments deep sleep even when it speeds falling asleep.",
+      "Dim screens in the final hour; run the 15-Minute Evening De-Stress Stretch instead of one more scroll."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Two failure modes deserve targeted fixes. The <strong>earlier-waking problem</strong> — drifting awake at 4:30 a.m. — usually means bedtime drifted late and the body is compensating; pull the whole window earlier, keep the wake time fixed, and let morning light do the re-anchoring. The <strong>fragmented-sleep problem</strong> — repeated wake-ups — responds to the boring fixes: cooler room, earlier caffeine cut-off, a real wind-down, and checking whether a heavy training session within two hours of bed is the culprit."
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "40+ PRO TIPTreat your wake time like a strength day: protected, scheduled, non-negotiable. It is the anchor everything else in Part III hangs from."
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "8.2 Hydration: The Joint & Energy Multiplier"
+    },
+    {
+     "type": "paragraph",
+     "text": "Cartilage and synovial fluid depend on adequate hydration to cushion joints — one reason the mobility work of Part I works better hydrated. Thirst cues dull with age, so mild dehydration often disguises itself as fatigue, headaches, or sluggish workouts. Sweat-heavy sessions (jogging in Singapore's humidity, HIIT, kickboxing) also deplete sodium faster than walking alone."
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Start the morning with 350-500 ml (12-16 oz) of water before coffee.",
+      "Keep a visible bottle at your desk; sip around workouts rather than chugging after them.",
+      "On hot days, heavy-sweat sessions, or travel, add a pinch of sodium and potassium — or an unsweetened electrolyte packet.",
+      "Aim for roughly 2-3 litres daily; the urine check: pale straw, not dark yellow and not fully clear."
+     ]
+    },
+    {
+     "type": "callout",
+     "title": "Key concepts",
+     "entries": [
+      {
+       "q": "What is it?",
+       "a": "A recovery-day is a training day whose job is adaptation: easy walks, mobility, gentle stretching, early sleep. It is scheduled, not leftover."
+      },
+      {
+       "q": "Why does it matter?",
+       "a": "Adaptation — the strength, the deeper sleep, the calmer resting heart rate — happens on rest days, not during workouts. Training seven days a week is training six days a week with extra inflammation."
+      },
+      {
+       "q": "When do I use it — and when not?",
+       "a": "One to two days per week, and any day an elevated resting heart rate, poor sleep, or yellow-light joints say the tank is empty. Match the format to the fatigue: stressed means mind-body and walking, not intervals."
+      },
+      {
+       "q": "How does it work in practice?",
+       "a": "Run the recovery-day checklist: an easy 20-30 minute walk, 10 minutes of mobility, 2-3 litres of water, protein on target, and lights-out on schedule. What not to do: compensate with a hard session, or confuse stillness on the sofa with recovery."
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "/content/books/html/img/main-book-fig22.png",
+     "alt": ""
+    },
+    {
+     "type": "paragraph",
+     "text": "<em>Stress versus capacity over a training block. The deload week (shaded) lets capacity swallow the deficit before it swallows you.</em>"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "KEY CONCEPTS — CHAPTER 8"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "<ul><li>Deep and REM sleep are when muscle rebuilds — protect wake time first, cool dark room, caffeine 8-10 h before bed.</li><li>Hydration is joint lubrication and energy; 2-3 litres daily, more with sweat, pale-straw urine check.</li><li>Recovery days are scheduled training, and the deload week (30-40% less volume, every 4-6 weeks) is the tool that keeps stress below capacity.</li></ul>"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Your action steps</strong>"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Fix your wake time for the next 14 days, weekend included.",
+      "Put a full water bottle on your bedside table tonight — it drinks before you do.",
+      "Mark your next deload week in the calendar now; it is not a reward you earn, it is a plan you keep."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ch-09",
+   "title": "Chapter 9 — Staying Consistent for Life",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Every plan in this book eventually meets a plateau, a business trip, a sick child, or a week when motivation resigns. This chapter is the maintenance manual: how to debug a stalled program, how to travel without losing momentum, and how to build habits that survive all of the above. Consistency is not a personality trait; it is a system with spare parts."
+    },
+    {
+     "type": "image",
+     "src": "/content/books/html/img/main-book-fig23.png",
+     "alt": ""
+    },
+    {
+     "type": "paragraph",
+     "text": "<em>The streak is a side effect. The system is the schedule, the fallback, and the identity.</em>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "9.1 The Plateau Diagnostic"
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Table 9.1 — Find your plateau, apply its fix</strong>"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Symptom",
+       "Most likely cause",
+       "First fix"
+      ],
+      [
+       "Strength stalled",
+       "Same stimulus for 4+ weeks; protein under target",
+       "Slow the eccentric tempo, add band tension, verify protein"
+      ],
+      [
+       "Fat loss stalled",
+       "Liquid calories; weekend portions; NEAT crept down",
+       "Audit drinks and weekends; add 1,500-2,000 daily steps"
+      ],
+      [
+       "Energy flat",
+       "Sleep debt; accumulated volume",
+       "Protect 7-8 hours; take a deload week (cut volume 30-40%)"
+      ],
+      [
+       "Joints grumpy",
+       "Progressed two levers at once; impact too frequent",
+       "Regress one step; swap a hard day for yoga; check shoe mileage"
+      ],
+      [
+       "Motivation gone",
+       "Program feels like a chore; all-or-nothing thinking",
+       "Shrink to the 10-minute dose; pick the sessions you actually enjoy"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "If progress stalls for four to six weeks despite an honest audit, change exactly one variable — intensity, volume, tempo, or recovery — and give it two weeks to speak. Sometimes less is more; the six levers of Chapter 2 are the complete control surface, and the planner toolkit's validators exist precisely because humans reliably reach for two levers at once."
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "9.2 Travel & Busy Seasons"
+    },
+    {
+     "type": "paragraph",
+     "text": "Pack a resistance band; they weigh nothing and unlock the entire row pattern. Rely on the 10-Minute Busy Day routine, hotel-hallway walks, and protein-anchor ordering — grilled proteins, salads, yogurt cups, eggs. The travel swap rule: a 20-minute outdoor walk plus a 10-minute hotel-room yoga or shadowboxing combo replaces any missed session. Travel minimums, when the day is a wall-to-wall meeting marathon: two minutes of mobility after brushing your teeth, one brisk 10-minute walk, protein at breakfast. That is a maintained week, not a lost one."
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "9.3 Setbacks, Soreness & the Never-Miss-Twice Rule"
+    },
+    {
+     "type": "paragraph",
+     "text": "Missing two workouts is a pause, not a failure — the schedule resumes at the next session, never at a punishment session. The rule that saves programs is <strong>never miss twice</strong>: one missed workout is life; two in a row is the start of a new, worse habit, so the second slot gets the 10-minute version no matter what. For soreness: mild next-day stiffness that eases with movement is green; soreness that changes your gait or sleeps badly is a yellow-light signal to take the recovery day. Habit stacking carries the load when motivation cannot — after I brush my teeth, I do five minutes of mobility — and chasing the post-workout feeling, rather than the scale, keeps the loop rewarding."
+    },
+    {
+     "type": "image",
+     "src": "/content/books/html/img/main-book-fig24.png",
+     "alt": ""
+    },
+    {
+     "type": "paragraph",
+     "text": "<em>The Weekend Hero: everything on Monday, nothing by Wednesday. The 80/20 rule and the 10-minute dose exist to prevent exactly this.</em>"
+    },
+    {
+     "type": "callout",
+     "title": "Key concepts",
+     "entries": [
+      {
+       "q": "What is it?",
+       "a": "A habit system with four levers: Cue (attach training to an existing routine), Routine (make the starting version tiny), Identity (become someone who moves), and Environment (make the desired behaviour the path of least resistance)."
+      },
+      {
+       "q": "Why does it matter?",
+       "a": "Motivation is weather; systems are climate. People who train for decades are not more disciplined — they have removed the daily decision, shrunk the start, surrounded themselves with cues, and let identity carry the flagging weeks."
+      },
+      {
+       "q": "When do I use it — and when not?",
+       "a": "Build the system in your first 30 days, and rebuild it whenever life changes shape — new job, new baby, new city. The levers also explain why the Movement Zone lives where you walk past it."
+      },
+      {
+       "q": "How does it work in practice?",
+       "a": "Cue: after I pour my morning coffee, I do the mobility flow. Routine: two minutes counts — a tiny start that almost always continues. Identity: write I am someone who trains for life where you will see it. Environment: mat unrolled, chair in place, shoes by the door; the 10-minute fallback card in the Zone."
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Know the boundary of self-help. See a <strong>physician</strong> if you experience chest pain, breathlessness out of proportion to effort, dizziness, or persistent joint pain. See a <strong>physical therapist</strong> for pain that persists beyond two weeks of honest regression, or any movement that catches, locks, or radiates. See a <strong>registered dietitian</strong> if you manage a medical condition — diabetes, kidney disease — that changes protein and hydration arithmetic. What this book can do is give you a safe, progressive system and the judgement to know when a yellow light is yellow; what it cannot do is diagnose."
+    },
+    {
+     "type": "paragraph",
+     "text": "The 90-day arc ties the book together. Days 1-30: master form — two strength sessions weekly, daily walks, one high-protein breakfast, plus the hybrid anchors of two yoga flows and one kickboxing or walk-jog session. Days 31-60: add the third strength or circuit session, progress one or two regressions, lock in bedtime, add one weekly HIIT session and lengthen jog intervals. Days 61-90: dial in weekly protein targets, track energy and mobility wins, and take the identity seriously — someone who trains for life, owns their hybrid rhythm of cardio power, agile combat movement and calm yoga recovery."
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "KEY CONCEPTS — CHAPTER 9"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "<ul><li>Plateaus have a diagnostic table — match the symptom, apply the one-variable fix.</li><li>Never miss twice; every session has a pre-decided 10-minute fallback.</li><li>Four habit levers: cue, tiny routine, identity, environment.</li><li>The 90-day arc: form, then volume, then identity. Days 1-30 / 31-60 / 61-90.</li></ul>"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Your action steps</strong>"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Write your cue-routine pair and install the 10-minute fallback card in your Movement Zone.",
+      "Run the plateau diagnostic on your last four weeks; apply exactly one fix.",
+      "Book your travel plan for the next trip now: band packed, walk scheduled, protein-anchored breakfast chosen."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>PART IV</strong>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>The Singapore Playbook</strong>"
+    },
+    {
+     "type": "paragraph",
+     "text": "The Health Promotion Board's MOVE IT ecosystem: free, instructor-led group fitness across Singapore's heartlands, parks, malls and workplaces — and exactly how to weave it into this book's system."
+    },
+    {
+     "type": "image",
+     "src": "/content/books/html/img/main-book-fig25.png",
+     "alt": ""
+    }
+   ]
+  },
+  {
+   "id": "ch-10",
+   "title": "Chapter 10 — HPB MOVE IT: Your Free Group-Fitness Layer",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Singapore's Health Promotion Board operates one of the most accessible fitness ecosystems anywhere through its <strong>MOVE IT</strong> initiative: free, instructor-led sessions across the island, discovered and booked through the <strong>Healthy 365</strong> app, which doubles as a scheduling hub and rewards tracker with Healthpoints and MVPA (Moderate-to-Vigorous Physical Activity) tracking. For residents used to S$20-35 per studio class, the zero-cost barrier removes the most common excuse for inactivity while still delivering structured, coach-led programming. This chapter treats MOVE IT not as a free gym substitute but as a structured on-ramp and maintenance layer for the system in Parts I-III."
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Table 10.1 — The MOVE IT programme lineup</strong>"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Programme",
+       "Format",
+       "Best for"
+      ],
+      [
+       "Sunrise In The City",
+       "Weekday morning, lunchtime and weekend studio/gym workouts: strength conditioning, dance fitness, mind-body, intervals",
+       "Adding structure around a work schedule — despite the name, sessions run all day"
+      ],
+      [
+       "Quick HIIT",
+       "30-45 min bodyweight and calisthenics bursts",
+       "The efficiency play when your week is packed"
+      ],
+      [
+       "Sundays @ The Park",
+       "Weekend outdoor boot camps: cardio dance, KpopX Fitness, Piloxing, yoga",
+       "Daylight, green space and a psychological lift — build a rain plan"
+      ],
+      [
+       "Mall Workouts & CAP",
+       "Hour-long Zumba, cardio dance and kickboxing in air-conditioned malls",
+       "The lowest-activation-energy option for hesitant starters"
+      ],
+      [
+       "Start2Move",
+       "Guided six-session starter track: squat, hinge, push, rotation plus habit building",
+       "Years-sedentary or returning-from-injury readers — the correct entry point, not Quick HIIT"
+      ],
+      [
+       "Healthy Workplace Ecosystem",
+       "Lunchtime or after-work classes at participating workplaces",
+       "Built-in social support with colleagues"
+      ],
+      [
+       "Active Family / Junior",
+       "Weekend parent-and-child movement sessions (roughly ages 4-6 and 7-12)",
+       "Building movement literacy early — and training while parenting"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Why it works: zero marginal cost encourages experimentation; rotating dance cardio, HIIT, yoga and circuits spreads mechanical load across joints and attacks boredom — the top reason people quit; fixed times and neighbourhood venues create external accountability, and the same faces notice absences; Healthpoints convert invisible effort into visible progress; and islandwide venues meet you where you already live, work and shop."
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "10.1 Fitting MOVE IT Into This Book's System"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>Treat classes as the base, then fill gaps deliberately.</strong> Group classes skew toward cardio, intervals and choreography; pair one or two per week with the progressive strength work of Chapter 3 plus dedicated mobility. Classes give aerobic base, accountability and variety — they will not, alone, build maximal strength.",
+      "<strong>Match format to recovery.</strong> Mind-body sessions on high-stress or poor-sleep days; Quick HIIT and Piloxing on rested days. Elevated resting heart rate means choose yoga over intervals.",
+      "<strong>Plan around climate and booking rules.</strong> Popular studio and mall slots fill fast — set a reminder for the Healthy 365 booking window, carry water and a towel, and keep one covered backup venue for every outdoor class.",
+      "<strong>Scale intensity deliberately.</strong> Coaches cue to the room's average, not to you — regress impact or range early in a block to protect tendons, and anchor effort with the Talk Test.",
+      "<strong>Anchor a two-week trial.</strong> One consistent time slot plus one backup near your commute; after two weeks, review which format you looked forward to and which venue was easiest, then double down.",
+      "<strong>Build a weekly template, not a wish list.</strong> A workable structure: two HPB classes (one cardio or interval, one mind-body or dance), one self-directed strength session, one mobility or walk day.",
+      "<strong>Use the social layer.</strong> Arrive five minutes early, learn the coach's name, exchange contacts with one regular; take the lunchtime class if your workplace participates.",
+      "<strong>Track beyond the class.</strong> Healthy 365 steps and MVPA are lagging indicators; keep a personal log of sessions, RPE and one qualitative note. Over 4-6 weeks the patterns show which formats energise versus drain you."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "The pitfalls are few and predictable: over-relying on high-intensity formats (cap Quick HIIT and K-kardio at two per week unless your aerobic base is solid — the 80/20 rule applies to free classes too); ignoring the strength gap (no amount of dance cardio substitutes for progressive resistance); booking only outdoor sessions in monsoon season; chasing the room's pace; and treating a missed booking as a failed week — the backup-slot rule exists precisely to absorb that."
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "KEY CONCEPTS — CHAPTER 10"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "<ul><li>MOVE IT is a structured on-ramp and maintenance system — coaching, variety, accountability, at zero cost.</li><li>Book through Healthy 365; set reminders for booking windows; keep a covered backup venue.</li><li>Two classes per week + one home strength session + one mobility/walk day is a complete template.</li><li>The two-week trial with a backup slot converts wishing into a plan.</li></ul>"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Your action steps</strong>"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Install Healthy 365, browse this month's MOVE IT schedule and shortlist two classes.",
+      "Book one cardio-style and one mind-body class for next week, plus one backup slot.",
+      "Run the two-week trial and log an RPE and one qualitative note per class."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>PART V</strong>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Your Training Technology</strong>"
+    },
+    {
+     "type": "paragraph",
+     "text": "The book's rules, expressed as software: a TypeScript planner toolkit that refuses broken training weeks, an interactive website, and a 3D form game. Because rules you can execute are rules you cannot fool."
+    },
+    {
+     "type": "image",
+     "src": "/content/books/html/img/main-book-fig26.png",
+     "alt": ""
+    }
+   ]
+  },
+  {
+   "id": "ch-11",
+   "title": "Chapter 11 — The Planner Toolkit",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Every rule in this book is checkable: strength days either are or are not non-consecutive; HIIT either is or is not back-to-back; hard minutes either are or are not within 20 percent of the week. This chapter introduces the small TypeScript toolkit that encodes those checks — the same code the tutorial series builds step by step, the website runs in its planner page, and the 3D game rewards in tempo challenges. One vocabulary, four surfaces."
+    },
+    {
+     "type": "image",
+     "src": "/content/books/html/img/main-book-fig27.png",
+     "alt": ""
+    },
+    {
+     "type": "paragraph",
+     "text": "<em>The ecosystem: books teach it, tutorials build it, the website hosts it, the game makes you feel it.</em>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "11.1 The Data Model"
+    },
+    {
+     "type": "paragraph",
+     "text": "A training week is data before it is advice. The shared vocabulary below — mirrored exactly in the website and the workbook labs — defines a Session (one scheduled block) and a WeekPlan (seven days of them), plus the Issue type the validator returns."
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "planner/src/types.ts — shared vocabulary typescript"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "export const DAYS = [\"Mon\", \"Tue\", \"Wed\", \"Thu\", \"Fri\", \"Sat\", \"Sun\"] as const;export type Day = (typeof DAYS)[number];export type Intensity = \"easy\" | \"hard\"; // Zone 2 vs the 20 percentexport interface Session { day: Day; title: string; discipline: \"strength\" | \"walking\" | \"jogging\" | \"hiit\" | \"yoga\" | \"kickboxing\" | \"mobility\" | \"balance\" | \"rest\"; minutes: number; intensity: Intensity;}export interface WeekPlan { name: string; sessions: Session[] }export interface Issue { severity: \"error\" | \"warning\" | \"info\"; code: string; // e.g. E_STRENGTH_CONSECUTIVE message: string;}"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Why a data model first? Because a schedule written in prose can argue with you, but a WeekPlan parsed from JSON either matches the types or fails loudly with the field that broke. That discipline — strict types, explicit errors, friendly messages — is the same one the book applies to form: define the standard, then check against it."
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "11.2 The Validator: The Book's Rules as Code"
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Table 11.1 — Validation rules and their codes</strong>"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Code",
+       "Severity",
+       "The book rule it enforces"
+      ],
+      [
+       "E_MISSING_STRENGTH",
+       "error",
+       "Zero strength sessions — strength is the non-negotiable pillar (Ch 2)"
+      ],
+      [
+       "E_STRENGTH_CONSECUTIVE",
+       "error",
+       "Strength days must be non-consecutive (Ch 2, Rule 1)"
+      ],
+      [
+       "E_HIIT_CONSECUTIVE",
+       "error",
+       "HIIT never on back-to-back days (Ch 5)"
+      ],
+      [
+       "E_EMPTY_PLAN",
+       "error",
+       "A week with no sessions is not a plan (Ch 4, minimum dose)"
+      ],
+      [
+       "W_TWO_RESTS_IN_A_ROW",
+       "warning",
+       "Never two full rest days in a row (Ch 2 Pro Tip)"
+      ],
+      [
+       "W_TOO_MUCH_HARD",
+       "warning",
+       "The 80/20 intensity rule (Ch 5)"
+      ],
+      [
+       "W_NO_MOBILITY",
+       "warning",
+       "At least one yoga or mobility session weekly (Ch 2)"
+      ],
+      [
+       "W_NO_AEROBIC",
+       "warning",
+       "Some aerobic work every week (Ch 5)"
+      ],
+      [
+       "I_AEROBIC_BUILDUP",
+       "info",
+       "Starting blocks may be below 150 min — build over 4-6 weeks"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Watching the validator catch a bad week is the fastest way to internalise the rules — the overloaded-week fixture breaks four of them at once:"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "terminal — planner validate (deliberately broken week) console"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "$ planner validate --plan fixtures/overloaded-week.json\"Overloaded Week - What Not To Do\" - 7 finding(s): x [ERROR] E_STRENGTH_CONSECUTIVE (Tue) Strength on Mon is followed by strength on Tue. Space strength days (e.g., Mon/Thu/Sat) so muscles can rebuild. x [ERROR] E_STRENGTH_CONSECUTIVE (Wed) x [ERROR] E_HIIT_CONSECUTIVE (Fri) ! [WARNING] W_TWO_RESTS_IN_A_ROW Sat and Sun are both rest days. Muscles grow when you rest, but the habit dies when you vanish - swap one for mobility. ! [WARNING] W_TOO_MUCH_HARD 96% of minutes are \"hard\". Keep roughly 80% easy... exit code: 1"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Notice what the tool did not do: it did not silently fix the week, and it did not scold. It stated each finding, cited the rule, and returned exit code 1 so a script — or the website's planner page — can react. Severity is information: errors block, warnings advise, infos teach."
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "11.3 Where the Rest of the Ecosystem Lives"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>The tutorial series</strong> (tutorials/part-00 through part-05) rebuilds this toolkit from an empty folder — types, protein maths, validation, CLI, logging, tests — with full verification steps at each stage.",
+      "<strong>The website</strong> hosts both books, every tutorial, the comic strips, the exercise videos, and short stories; its Planner page runs the same validation in your browser, and its Library lets you upload your own books, docs, comics, videos and stories.",
+      "<strong>FormForge 3D</strong>, the website's React Three Fiber game, turns Chapter 2's tempo rules into challenges: hit the target depth, match the beat, keep the form lights green — and watch what rushed reps do to your score.",
+      "<strong>The companion workbook</strong> gives every chapter a lab with complete answer keys, including a planner CLI challenge that bridges to the tutorials."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "The point of the ecosystem is transfer of ownership. A book can tell you the rules; code makes you apply them; a game makes you feel them; and a workbook asks you to teach them back. By Chapter 11, you have all four."
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "KEY CONCEPTS — CHAPTER 11"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "<ul><li>Every training rule in this book is checkable — so it is executable.</li><li>WeekPlan data + validator findings (error/warning/info) = honest, scriptable coaching.</li><li>The same toolkit powers the CLI, the website's Planner page and the game's scoring.</li><li>Severity semantics: errors block, warnings advise, infos teach.</li></ul>"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Your action steps</strong>"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Run the planner against your current week: npm run cli -- validate --plan my-week.json.",
+      "Fix every error, negotiate with every warning, and smile at the infos.",
+      "Start tutorial Part 0 when you want the rules in your own hands, line by line."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "app-a",
+   "title": "Appendix A — Quick-Reference Exercise Index",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "<strong>Table A.1 — Every movement in the book, by pillar</strong>"
+    },
+    {
+     "type": "callout",
+     "title": "Key concepts",
+     "entries": [
+      {
+       "q": "Pillar",
+       "a": "Movements"
+      },
+      {
+       "q": "Strength",
+       "a": "Chair-to-Stand · Incline Push-Up · Band/Towel Row · Glute Bridge · Dead Bug · Assisted Split Squat"
+      },
+      {
+       "q": "Cardio",
+       "a": "Marching Knee Drives · Step-Jacks · Shadow Boxing · Skater Steps · Cross-Body Crunches · Brisk Posture Walk · Cadence Jog · Squat-to-Reach · High-Knee Intervals · Elevated Mountain Climber"
+      },
+      {
+       "q": "Balance",
+       "a": "Single-Leg Stance · Tandem Walk · Bird-Dog · Clock Reaches · Calf Raise-to-Hold · Tree Pose"
+      },
+      {
+       "q": "Mobility/Yoga",
+       "a": "Cat-Cow · Open-Book · 90/90 Switches · Wall Angels · World's Greatest Stretch · Downward Dog · Warrior II"
+      },
+      {
+       "q": "Flexibility",
+       "a": "Doorway Chest · Seated Figure-4 · Standing Calf · Neck/Trap Release · Child's Pose"
+      },
+      {
+       "q": "Kickboxing",
+       "a": "Jab-Cross · Front Push Kick (Teep) · Lead Hook & Rear Knee"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "app-b",
+   "title": "Appendix B — 4-Week Progressive Plan Tracker",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "<strong>Table B.1 — Photocopy or recreate in the workbook</strong>"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Week",
+       "Strength days",
+       "Cardio minutes",
+       "Mobility days",
+       "Focus"
+      ],
+      [
+       "1",
+       "2",
+       "60 total",
+       "3",
+       "Form first; regressions welcome"
+      ],
+      [
+       "2",
+       "2",
+       "75 total",
+       "4",
+       "Add one rep per set"
+      ],
+      [
+       "3",
+       "3",
+       "90 total",
+       "4",
+       "Try progression variations"
+      ],
+      [
+       "4",
+       "3",
+       "90 total",
+       "5",
+       "Deload week — lighter intensity"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "app-c",
+   "title": "Appendix C — Protein Quick-Reference",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "<strong>Table C.1 — Rough protein content of common anchors</strong>"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Anchor",
+       "Typical serving",
+       "Protein"
+      ],
+      [
+       "Greek yogurt, plain",
+       "1 cup (245 g)",
+       "~20-25 g"
+      ],
+      [
+       "Eggs",
+       "2 large + 1/2 cup whites",
+       "~25-30 g"
+      ],
+      [
+       "Tuna or salmon",
+       "1 can (120-150 g) / 1 fillet",
+       "~25-35 g"
+      ],
+      [
+       "Chicken breast",
+       "120 g cooked",
+       "~35 g"
+      ],
+      [
+       "Tofu, firm",
+       "200 g",
+       "~20-30 g"
+      ],
+      [
+       "Lentils, cooked",
+       "1 cup",
+       "~18 g"
+      ],
+      [
+       "Edamame",
+       "1 cup shelled",
+       "~17-20 g"
+      ],
+      [
+       "Cottage cheese",
+       "1 cup",
+       "~25 g"
+      ],
+      [
+       "Whey/plant shake",
+       "1 scoop with water",
+       "~20-25 g"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "SAFETY NOTEServing sizes and protein figures are practical estimates for meal planning, not laboratory values; check packaging for exact numbers, and adjust for medical guidance where it applies."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "app-d",
+   "title": "Appendix D — Glossary",
+   "blocks": [
+    {
+     "type": "callout",
+     "title": "Key concepts",
+     "entries": [
+      {
+       "q": "Term",
+       "a": "Plain-English definition"
+      },
+      {
+       "q": "Anabolic resistance",
+       "a": "The reduced muscle-building response to protein and training after 40; overcome with intentional strength work and 25-40 g per-meal protein"
+      },
+      {
+       "q": "Deload",
+       "a": "A planned lighter week (volume cut 30-40%) that lets adaptation catch up"
+      },
+      {
+       "q": "Eccentric",
+       "a": "The lowering phase of a movement; slowing it to 3-4 seconds multiplies muscle tension"
+      },
+      {
+       "q": "MVPA",
+       "a": "Moderate-to-Vigorous Physical Activity, the metric HPB tracks in Healthy 365"
+      },
+      {
+       "q": "NEAT",
+       "a": "Non-Exercise Activity Thermogenesis — daily movement outside workouts: walking, chores, standing"
+      },
+      {
+       "q": "Progressive overload",
+       "a": "Gradually increasing training demand via tempo, range, leverage, unilateral work, density or load"
+      },
+      {
+       "q": "Regression",
+       "a": "The easier version of an exercise — a prescription, not a failure"
+      },
+      {
+       "q": "RPE",
+       "a": "Rate of Perceived Exertion, a 1-10 effort scale"
+      },
+      {
+       "q": "Sarcopenia",
+       "a": "Age-related muscle loss, roughly 3-8% per decade after 30 when sedentary"
+      },
+      {
+       "q": "Synovial fluid",
+       "a": "The joints' natural lubricant; movement stimulates its production — motion is lotion"
+      },
+      {
+       "q": "Zone 2",
+       "a": "Easy, conversational aerobic intensity where full sentences are comfortable"
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<em>This book is for informational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always seek the advice of your physician or other qualified health provider with any questions regarding a medical condition.</em>"
+    }
+   ]
+  }
+ ]
+}

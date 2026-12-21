@@ -1,0 +1,12 @@
+{
+  "name": "Overloaded Week — What Not To Do",
+  "sessions": [
+    { "day": "Mon", "title": "Heavy Full-Body Strength", "discipline": "strength", "minutes": 60, "intensity": "hard" },
+    { "day": "Tue", "title": "Another Heavy Strength Day (back-to-back!)", "discipline": "strength", "minutes": 60, "intensity": "hard" },
+    { "day": "Wed", "title": "Third Strength Day in a Row", "discipline": "strength", "minutes": 60, "intensity": "hard" },
+    { "day": "Thu", "title": "HIIT Intervals 30-Min", "discipline": "hiit", "minutes": 30, "intensity": "hard" },
+    { "day": "Fri", "title": "HIIT Again (back-to-back!)", "discipline": "hiit", "minutes": 30, "intensity": "hard" },
+    { "day": "Sat", "title": "Full Rest", "discipline": "rest", "minutes": 5, "intensity": "easy" },
+    { "day": "Sun", "title": "Second Full Rest Day in a Row", "discipline": "rest", "minutes": 5, "intensity": "easy" }
+  ]
+}

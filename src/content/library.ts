@@ -1,0 +1,233 @@
+// Library manifest — the original repository's downloadable/downloadable-view
+// material, mapped to this app's /public/content paths. Books also exist as
+// fully structured lessons inside the academies.
+
+export interface LibraryItem {
+  id: string;
+  type: "book" | "doc" | "tutorial" | "comic" | "video" | "story";
+  title: string;
+  description: string;
+  /** Path under /public. */
+  url: string;
+  format: "pdf" | "docx" | "md" | "png" | "mp4";
+  tags: string[];
+  /** Academy lesson that covers this material, if any. */
+  lessonId?: string;
+  sizeLabel: string;
+}
+
+export const LIBRARY_ITEMS: LibraryItem[] = [
+  {
+    id: "book-main-pdf",
+    type: "book",
+    title: "Main Book (PDF) — The Complete No-Gym Edition",
+    description:
+      "The complete instructional book: over-40 physiology, the weekly blueprint, the exercise library, workouts, nutrition, sleep, the Singapore playbook and the planner toolkit.",
+    url: "/content/books/main-book.pdf",
+    format: "pdf",
+    tags: ["strength", "cardio", "nutrition", "singapore"],
+    sizeLabel: "3.5 MB",
+  },
+  {
+    id: "book-main-docx",
+    type: "book",
+    title: "Main Book (DOCX)",
+    description: "Editable Word export of the Main Book (Draft Edition).",
+    url: "/content/books/main-book.docx",
+    format: "docx",
+    tags: ["editable"],
+    sizeLabel: "2.5 MB",
+  },
+  {
+    id: "book-workbook-pdf",
+    type: "book",
+    title: "Companion Workbook (PDF)",
+    description:
+      "Eight guided labs: baseline tests, week design, form-check checklists, spot-the-fault challenges, protein drills, habit levers, the Singapore trial and a full answer key.",
+    url: "/content/books/companion-workbook.pdf",
+    format: "pdf",
+    tags: ["labs", "answer key", "worksheets"],
+    sizeLabel: "1.7 MB",
+  },
+  {
+    id: "book-workbook-docx",
+    type: "book",
+    title: "Companion Workbook (DOCX)",
+    description: "Editable Word export of the Companion Workbook.",
+    url: "/content/books/companion-workbook.docx",
+    format: "docx",
+    tags: ["editable"],
+    sizeLabel: "0.9 MB",
+  },
+  {
+    id: "comic-hero",
+    type: "comic",
+    title: "Comic — The Weekend Hero",
+    description: "Everything on Monday, nothing by Wednesday. Mei learns the 10-minute minimum dose.",
+    url: "/content/comics/comic-1-the-hero-week-1.png",
+    format: "png",
+    tags: ["comic", "80/20"],
+    lessonId: "comic-the-weekend-hero",
+    sizeLabel: "142 KB",
+  },
+  {
+    id: "comic-traffic-light",
+    type: "comic",
+    title: "Comic — The Traffic Light",
+    description: "Act on the colour, not on your ego. Kiko learns the traffic-light rule the easy way.",
+    url: "/content/comics/comic-2-traffic-light.png",
+    format: "png",
+    tags: ["comic", "traffic lights"],
+    lessonId: "comic-traffic-light",
+    sizeLabel: "128 KB",
+  },
+  {
+    id: "story-kiko",
+    type: "story",
+    title: "Story — Kiko Learns to Rest",
+    description: "A training robot with excellent hardware and terrible firmware discovers rest days.",
+    url: "/content/stories/kiko-learns-to-rest.md",
+    format: "md",
+    tags: ["recovery", "rest"],
+    lessonId: "kiko-learns-to-rest",
+    sizeLabel: "2 KB",
+  },
+  {
+    id: "story-two-day-rule",
+    type: "story",
+    title: "Story — The Two-Day Rule",
+    description: "Missing once is life; missing twice is the start of a new habit.",
+    url: "/content/stories/the-two-day-rule.md",
+    format: "md",
+    tags: ["consistency"],
+    lessonId: "story-two-day-rule",
+    sizeLabel: "2 KB",
+  },
+  {
+    id: "doc-source-manual",
+    type: "doc",
+    title: "Source Manual — Quick Reference Card",
+    description: "Every rule the ecosystem executes: weekly targets, scheduling rules, 80/20, protein maths, traffic lights and validator codes.",
+    url: "/content/docs/source-manual.md",
+    format: "md",
+    tags: ["reference", "rules"],
+    lessonId: "source-manual",
+    sizeLabel: "2 KB",
+  },
+  {
+    id: "doc-author-note",
+    type: "doc",
+    title: "About the Author",
+    description: "Sean Wong's background and how it shapes this project.",
+    url: "/content/docs/author-note.md",
+    format: "md",
+    tags: ["author"],
+    sizeLabel: "1 KB",
+  },
+  {
+    id: "tutorial-part-0",
+    type: "tutorial",
+    title: "Tutorial Part 0 — Introduction & Blueprint Orientation",
+    description: "Ecosystem map, architecture and workspace setup for the planner toolkit series.",
+    url: "/content/tutorials/part-00-introduction.md",
+    format: "md",
+    tags: ["typescript", "tutorial"],
+    sizeLabel: "36 KB",
+  },
+  {
+    id: "tutorial-part-1",
+    type: "tutorial",
+    title: "Tutorial Part 1 — Project Setup & Shared Types",
+    description: "package.json, tsconfig and src/types.ts, line by line.",
+    url: "/content/tutorials/part-01-setup-and-types.md",
+    format: "md",
+    tags: ["typescript", "tutorial"],
+    sizeLabel: "35 KB",
+  },
+  {
+    id: "tutorial-part-2",
+    type: "tutorial",
+    title: "Tutorial Part 2 — The Protein Calculator",
+    description: "calculateProteinTargets() — 1.2–1.6 g/kg with 5 g rounding, built from scratch.",
+    url: "/content/tutorials/part-02-protein-calculator.md",
+    format: "md",
+    tags: ["typescript", "tutorial", "protein"],
+    sizeLabel: "33 KB",
+  },
+  {
+    id: "tutorial-part-3",
+    type: "tutorial",
+    title: "Tutorial Part 3 — Parsing & Validating a Weekly Plan",
+    description: "parseWeekPlan(), validateWeekPlan() and the E_/W_/I_ rule codes.",
+    url: "/content/tutorials/part-03-schedule-validation.md",
+    format: "md",
+    tags: ["typescript", "tutorial", "validation"],
+    sizeLabel: "46 KB",
+  },
+  {
+    id: "tutorial-part-4",
+    type: "tutorial",
+    title: "Tutorial Part 4 — The CLI, Logging & Exit Codes",
+    description: "planner protein | validate | summary, exit codes 0/1/2/3.",
+    url: "/content/tutorials/part-04-cli-and-logging.md",
+    format: "md",
+    tags: ["typescript", "tutorial", "cli"],
+    sizeLabel: "52 KB",
+  },
+  {
+    id: "tutorial-part-5",
+    type: "tutorial",
+    title: "Tutorial Part 5 — Testing, Hardening & Wiring to the Website",
+    description: "The 15-test suite, mutation exercise and hardening checklist.",
+    url: "/content/tutorials/part-05-testing-and-hardening.md",
+    format: "md",
+    tags: ["typescript", "tutorial", "testing"],
+    sizeLabel: "48 KB",
+  },
+];
+
+export const VIDEO_ITEMS: LibraryItem[] = [
+  {
+    id: "video-chair-squat",
+    type: "video",
+    title: "Form Video — Chair-to-Stand",
+    description: "The narrated form sequence for the Chair-to-Stand (Form School).",
+    url: "/content/videos/chair-squat.mp4",
+    format: "mp4",
+    tags: ["form", "strength"],
+    lessonId: "form-school-chair-to-stand",
+    sizeLabel: "3.7 MB",
+  },
+  {
+    id: "video-incline-pushup",
+    type: "video",
+    title: "Form Video — Incline Push-Up",
+    description: "The narrated form sequence for the Incline Push-Up (Form School).",
+    url: "/content/videos/incline-pushup.mp4",
+    format: "mp4",
+    tags: ["form", "strength"],
+    sizeLabel: "3.3 MB",
+  },
+  {
+    id: "video-glute-bridge",
+    type: "video",
+    title: "Form Video — Glute Bridge",
+    description: "The narrated form sequence for the Glute Bridge (Form School).",
+    url: "/content/videos/glute-bridge.mp4",
+    format: "mp4",
+    tags: ["form", "strength"],
+    lessonId: "form-school-glute-bridge",
+    sizeLabel: "3.7 MB",
+  },
+  {
+    id: "video-dead-bug",
+    type: "video",
+    title: "Form Video — Dead Bug",
+    description: "The narrated form sequence for the Dead Bug (Form School).",
+    url: "/content/videos/dead-bug.mp4",
+    format: "mp4",
+    tags: ["form", "strength"],
+    lessonId: "form-school-dead-bug",
+    sizeLabel: "3.9 MB",
+  },
+];

@@ -1,0 +1,12 @@
+{
+  "name": "Intermediate Week — Hybrid Engine",
+  "sessions": [
+    { "day": "Mon", "title": "30-Min Full-Body Strength (Track B) + 15-Min Walk", "discipline": "strength", "minutes": 45, "intensity": "easy" },
+    { "day": "Tue", "title": "20-Min Low-Impact Cardio Circuit + 15-Min Evening Stretch", "discipline": "walking", "minutes": 35, "intensity": "easy" },
+    { "day": "Wed", "title": "15-Min Morning Mobility + 30-Min Brisk Walk / Cycling", "discipline": "mobility", "minutes": 45, "intensity": "easy" },
+    { "day": "Thu", "title": "30-Min Full-Body Strength (Track B) + Single-Leg Balance Finisher", "discipline": "strength", "minutes": 35, "intensity": "easy" },
+    { "day": "Fri", "title": "20-Min Joint-Friendly HIIT Intervals + Mobility", "discipline": "hiit", "minutes": 20, "intensity": "hard" },
+    { "day": "Sat", "title": "Combo Day — Strength (Track B) + 10-Min Shadow Kickboxing", "discipline": "strength", "minutes": 40, "intensity": "easy" },
+    { "day": "Sun", "title": "Active recovery walk & restorative yoga", "discipline": "yoga", "minutes": 30, "intensity": "easy" }
+  ]
+}

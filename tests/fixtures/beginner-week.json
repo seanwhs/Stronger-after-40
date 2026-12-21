@@ -1,0 +1,12 @@
+{
+  "name": "Beginner Week — Form First",
+  "sessions": [
+    { "day": "Mon", "title": "30-Min Full-Body Strength (Track A) + 10-Min Walk", "discipline": "strength", "minutes": 40, "intensity": "easy" },
+    { "day": "Tue", "title": "15-Min Morning Mobility + 20-Min Brisk Walk", "discipline": "mobility", "minutes": 35, "intensity": "easy" },
+    { "day": "Wed", "title": "Active Recovery — Evening De-Stress Stretch + easy stroll", "discipline": "yoga", "minutes": 25, "intensity": "easy" },
+    { "day": "Thu", "title": "30-Min Full-Body Strength (Track A) + Balance drill", "discipline": "strength", "minutes": 32, "intensity": "easy" },
+    { "day": "Fri", "title": "20-Min Low-Impact Cardio Circuit", "discipline": "walking", "minutes": 20, "intensity": "easy" },
+    { "day": "Sat", "title": "Outdoor walk / family activity", "discipline": "walking", "minutes": 40, "intensity": "easy" },
+    { "day": "Sun", "title": "Full rest & reset", "discipline": "rest", "minutes": 10, "intensity": "easy" }
+  ]
+}

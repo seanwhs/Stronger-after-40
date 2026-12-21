@@ -1,0 +1,1861 @@
+{
+ "id": "companion-workbook",
+ "title": "Stronger After 40 — The Companion Workbook",
+ "chapters": [
+  {
+   "id": "front",
+   "title": "Front matter",
+   "blocks": [
+    {
+     "type": "table",
+     "rows": [
+      [
+       "S T R O N G E R A F T E R 4 0The CompanionWorkbookGuided labs, form checklists, debugging challenges, worksheets and complete answer keysSean Wong — Enterprise Architect · ACTA-Certified Technical TrainerDraft EditionBring a pen. The Answer Key will still be there afterwards.Stronger After 40 Series Draft Edition"
+      ]
+     ]
+    },
+    {
+     "type": "image",
+     "src": "/content/books/html/img/companion-workbook-fig01.png",
+     "alt": ""
+    },
+    {
+     "type": "paragraph",
+     "text": "<em>Mei fills the plan; Coach Kai keeps the score. The workbook is where reading becomes doing.</em>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "How This Workbook Works"
+    },
+    {
+     "type": "paragraph",
+     "text": "This companion workbook turns Stronger After 40 into eight guided labs. Every lab has the same shape: a short recap of the concepts it trains, hands-on exercises with worksheets you genuinely fill in, at least one debugging challenge where you diagnose a faulty week or a faulty form, and a checklist to close the loop. Complete answers for every single exercise live in the Answer Key at the back — look only after you have written your own attempt, because the retrieving is the training."
+    },
+    {
+     "type": "paragraph",
+     "text": "Tools you need: a pen, this document printed or open beside your Movement Zone, the main book for reference, and — for Lab 8 — the planner toolkit from the tutorials folder (optional but recommended). Each lab takes 20 to 45 minutes. Do them in order the first time; afterwards, they double as reusable worksheets: Lab 3's checklists belong in your Movement Zone, and Lab 6's plateau debugger is worth reprinting every quarter."
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Draft Edition note:</strong> the content is complete and publication-grade; page layout may still be polished between drafts. The Answer Key is final."
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Table of Contents</strong>"
+    },
+    {
+     "type": "paragraph",
+     "text": "How This Workbook Works"
+    },
+    {
+     "type": "paragraph",
+     "text": "Lab 1 — Baseline & Your Movement Zone 2"
+    },
+    {
+     "type": "paragraph",
+     "text": "Exercise 1.1 — The Movement Zone Audit 2"
+    },
+    {
+     "type": "paragraph",
+     "text": "Exercise 1.2 — Six Baseline Capability Tests 3"
+    },
+    {
+     "type": "paragraph",
+     "text": "Exercise 1.3 — Traffic-Light Calibration 3"
+    },
+    {
+     "type": "paragraph",
+     "text": "Lab 2 — Design Your Training Week 4"
+    },
+    {
+     "type": "paragraph",
+     "text": "Exercise 2.1 — The Four Rules Recall 5"
+    },
+    {
+     "type": "paragraph",
+     "text": "Exercise 2.2 — Design Your Week 6"
+    },
+    {
+     "type": "paragraph",
+     "text": "Exercise 2.3 — Debug the Broken Week 6"
+    },
+    {
+     "type": "paragraph",
+     "text": "Lab 3 — Form School: The Strength Six 7"
+    },
+    {
+     "type": "paragraph",
+     "text": "Exercise 3.1 — Form-Check Checklists 7"
+    },
+    {
+     "type": "paragraph",
+     "text": "Exercise 3.2 — Spot the Fault (Field Guide) 8"
+    },
+    {
+     "type": "paragraph",
+     "text": "Exercise 3.3 — My Cue Cards 9"
+    },
+    {
+     "type": "paragraph",
+     "text": "Lab 4 — Cardio, Flow & Combat Calibration 10"
+    },
+    {
+     "type": "paragraph",
+     "text": "Exercise 4.1 — Talk Test Calibration 11"
+    },
+    {
+     "type": "paragraph",
+     "text": "Exercise 4.2 — The 80/20 Week Audit 11"
+    },
+    {
+     "type": "paragraph",
+     "text": "Exercise 4.3 — Build One Safe Kickboxing Round 12"
+    },
+    {
+     "type": "paragraph",
+     "text": "Lab 5 — Fuel & Sleep Engineering 13"
+    },
+    {
+     "type": "paragraph",
+     "text": "Exercise 5.1 — Protein Target Drills 14"
+    },
+    {
+     "type": "paragraph",
+     "text": "Exercise 5.2 — Design a Protein-Forward Day 14"
+    },
+    {
+     "type": "paragraph",
+     "text": "Exercise 5.3 — The Sleep Routine Builder 14"
+    },
+    {
+     "type": "paragraph",
+     "text": "Lab 6 — Consistency Engineering & Plateau Debugging 15"
+    },
+    {
+     "type": "paragraph",
+     "text": "Exercise 6.1 — Install the Four Levers 16"
+    },
+    {
+     "type": "paragraph",
+     "text": "Exercise 6.2 — Plateau Debugging Flow 16"
+    },
+    {
+     "type": "paragraph",
+     "text": "Exercise 6.3 — Travel Minimums 17"
+    },
+    {
+     "type": "paragraph",
+     "text": "Lab 7 — The Singapore Playbook 18"
+    },
+    {
+     "type": "paragraph",
+     "text": "Exercise 7.1 — Format Matching 18"
+    },
+    {
+     "type": "paragraph",
+     "text": "Exercise 7.2 — The Two-Week Trial Plan 19"
+    },
+    {
+     "type": "paragraph",
+     "text": "Lab 8 — Capstone: Your 4-Week Plan & the Planner Bridge 20"
+    },
+    {
+     "type": "paragraph",
+     "text": "Exercise 8.1 — The Four-Week Progression 20"
+    },
+    {
+     "type": "paragraph",
+     "text": "Exercise 8.2 — Baseline Re-Test 20"
+    },
+    {
+     "type": "paragraph",
+     "text": "Exercise 8.3 — The Planner Bridge (Optional, Recommended) 21"
+    },
+    {
+     "type": "paragraph",
+     "text": "Answer Key — Complete Worked Answers 22"
+    },
+    {
+     "type": "paragraph",
+     "text": "Lab 1 — Answers 22"
+    },
+    {
+     "type": "paragraph",
+     "text": "Lab 2 — Answers 23"
+    },
+    {
+     "type": "paragraph",
+     "text": "Lab 3 — Answers 23"
+    },
+    {
+     "type": "paragraph",
+     "text": "Lab 4 — Answers 24"
+    },
+    {
+     "type": "paragraph",
+     "text": "Lab 5 — Answers 24"
+    },
+    {
+     "type": "paragraph",
+     "text": "Lab 6 — Answers 25"
+    },
+    {
+     "type": "paragraph",
+     "text": "Lab 7 — Answers 25"
+    },
+    {
+     "type": "paragraph",
+     "text": "Lab 8 — Answers 26"
+    },
+    {
+     "type": "paragraph",
+     "text": "Self-Assessment Rubrics 26"
+    },
+    {
+     "type": "paragraph",
+     "text": "<em>Note: This Table of Contents is generated via field codes. To ensure page number accuracy after editing, right-click the TOC and select Update Field.</em>"
+    }
+   ]
+  },
+  {
+   "id": "ch-lab-1-baseline-your-move",
+   "title": "Lab 1 — Baseline & Your Movement Zone",
+   "blocks": [
+    {
+     "type": "table",
+     "rows": [
+      [
+       "KEY CONCEPTS — LAB 1 OBJECTIVES"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "<ul><li>Audit your Movement Zone against the book's safety standards.</li><li>Record honest baselines for the six capability tests.</li><li>Calibrate the traffic-light rule against your own body's signals.</li></ul>"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Before the first workout, engineers measure. This lab inventories your space and your starting capability so that progress becomes visible in four weeks — and so that regressions are chosen by data, not pride."
+    },
+    {
+     "type": "image",
+     "src": "/content/books/html/img/companion-workbook-fig02.png",
+     "alt": ""
+    },
+    {
+     "type": "paragraph",
+     "text": "<em>The Movement Zone: chair, wall, mat, bottles, backpack — every item has a job.</em>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Exercise 1.1 — The Movement Zone Audit"
+    },
+    {
+     "type": "paragraph",
+     "text": "Rate each item pass or fix. An item that fails gets one action, written down, before your first session."
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Worksheet 1.1 — Zone audit (example row filled)</strong>"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Checkpoint",
+       "Standard",
+       "Example",
+       "Your result"
+      ],
+      [
+       "Chair test",
+       "No wheels, no wobble, no fold mechanism; pressed against a wall it does not slide",
+       "PASS",
+       "(write pass or fix)"
+      ],
+      [
+       "Floor space",
+       "About 6 x 6 feet (2 x 2 m) clear; nothing breakable in arm's reach",
+       "PASS",
+       "(your result)"
+      ],
+      [
+       "Wall space",
+       "Clear stretch of wall for push-ups and wall angels",
+       "PASS",
+       "(your result)"
+      ],
+      [
+       "Flooring",
+       "Mat or towel down for floor work; grip socks on slippery hardwood",
+       "FIX — mat ordered",
+       "(your result)"
+      ],
+      [
+       "Hydration",
+       "Water bottle visible in the Zone",
+       "PASS",
+       "(your result)"
+      ],
+      [
+       "Visibility",
+       "Zone is on a path you walk daily",
+       "FIX — moved lamp",
+       "(your result)"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Exercise 1.2 — Six Baseline Capability Tests"
+    },
+    {
+     "type": "paragraph",
+     "text": "Do each test fresh, never in pain, with the regression allowed. Record the number and the version you used — progress in four weeks means either a better number or the same number at a harder version. Both count."
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Worksheet 1.2 — Baselines (example row filled)</strong>"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Test",
+       "How to score",
+       "Example baseline",
+       "Your baseline"
+      ],
+      [
+       "Chair-to-Stand",
+       "Reps in 45 s, controlled taps, any chair height noted",
+       "14 reps, standard chair",
+       "(your numbers)"
+      ],
+      [
+       "Incline Push-Up",
+       "Reps in 45 s at your current surface height",
+       "10 reps, kitchen counter",
+       "(your numbers)"
+      ],
+      [
+       "Band/Towel Row",
+       "Reps in 45 s with a one-second squeeze",
+       "12 reps, light band",
+       "(your numbers)"
+      ],
+      [
+       "Glute Bridge hold",
+       "Seconds held with knees-hips-shoulders aligned",
+       "22 s",
+       "(your numbers)"
+      ],
+      [
+       "Dead Bug",
+       "Slow alternating reaches, reps before back lifts",
+       "6 per side",
+       "(your numbers)"
+      ],
+      [
+       "Single-Leg Stance",
+       "Best of three holds per foot, seconds",
+       "18 s left, 14 s right",
+       "(your numbers)"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "40+ PRO TIPPhotograph this worksheet. In four weeks, repeat it in Lab 8. Numbers beat feelings when motivation negotiates."
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Exercise 1.3 — Traffic-Light Calibration"
+    },
+    {
+     "type": "paragraph",
+     "text": "During any easy walk today, sort three sensations you notice into green, yellow or red, and write the action the book prescribes. The goal is a personal, felt definition — not a memorised table."
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Worksheet 1.3 — My traffic lights (example row filled)</strong>"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Sensation",
+       "My light",
+       "My action"
+      ],
+      [
+       "Calf burn on the third hill",
+       "Green",
+       "Continue; this is adaptation"
+      ],
+      [
+       "(sensation you noticed)",
+       "(colour)",
+       "(the action the rule prescribes)"
+      ],
+      [
+       "(sensation you noticed)",
+       "(colour)",
+       "(the action the rule prescribes)"
+      ],
+      [
+       "(sensation you noticed)",
+       "(colour)",
+       "(the action the rule prescribes)"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Your action steps</strong>"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Fix every FAIL from Worksheet 1.1 before your first session.",
+      "Store Worksheet 1.2 in the Movement Zone for the Lab 8 re-test.",
+      "Rehearse the red-light rule out loud once: stop, regress or seek help — no negotiating."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ch-lab-2-design-your-traini",
+   "title": "Lab 2 — Design Your Training Week",
+   "blocks": [
+    {
+     "type": "table",
+     "rows": [
+      [
+       "KEY CONCEPTS — LAB 2 OBJECTIVES"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "<ul><li>Apply the four scheduling rules to a blank week.</li><li>Repair a deliberately broken week using the rules.</li><li>Choose strength days and fallbacks like an engineer, not a hopeful.</li></ul>"
+      ]
+     ]
+    },
+    {
+     "type": "image",
+     "src": "/content/books/html/img/companion-workbook-fig03.png",
+     "alt": ""
+    },
+    {
+     "type": "paragraph",
+     "text": "<em>A week is a board game: place strength tiles first, then walk the rest around them.</em>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Exercise 2.1 — The Four Rules Recall"
+    },
+    {
+     "type": "paragraph",
+     "text": "From memory, write the four scheduling rules from Chapter 2 in your own words, then check against the Answer Key. Own words or it did not happen."
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Worksheet 2.1 — Rules in my words</strong>"
+    },
+    {
+     "type": "callout",
+     "title": "Key concepts",
+     "entries": [
+      {
+       "q": "Rule",
+       "a": "My version"
+      },
+      {
+       "q": "Rule 1",
+       "a": "Strength days never touch each other — Mon/Thu/Sat style"
+      },
+      {
+       "q": "Rule 2",
+       "a": "(your words about cardio and intensity)"
+      },
+      {
+       "q": "Rule 3",
+       "a": "(your words about balance)"
+      },
+      {
+       "q": "Rule 4",
+       "a": "(your words about rest days)"
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Exercise 2.2 — Design Your Week"
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Worksheet 2.2 — My real week (example row filled)</strong>"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Day",
+       "Session (discipline + minutes)",
+       "Rules it honours"
+      ],
+      [
+       "Monday",
+       "Full-Body Strength A + 10-min walk (45)",
+       "R1: first strength day"
+      ],
+      [
+       "Tuesday",
+       "(session + minutes)",
+       "(rules honoured)"
+      ],
+      [
+       "Wednesday",
+       "(session + minutes)",
+       "(rules honoured)"
+      ],
+      [
+       "Thursday",
+       "(session + minutes)",
+       "(rules honoured)"
+      ],
+      [
+       "Friday",
+       "(session + minutes)",
+       "(rules honoured)"
+      ],
+      [
+       "Saturday",
+       "(session + minutes)",
+       "(rules honoured)"
+      ],
+      [
+       "Sunday",
+       "(session + minutes)",
+       "(rules honoured)"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Exercise 2.3 — Debug the Broken Week"
+    },
+    {
+     "type": "paragraph",
+     "text": "A colleague's week: Monday strength, Tuesday strength, Wednesday HIIT, Thursday HIIT, Friday nothing, Saturday nothing, Sunday strength. Find every rule it breaks, rank the fixes, and rewrite the week. Compare with the Answer Key — it walks the repair step by step."
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Worksheet 2.3 — Fault log</strong>"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Day pair",
+       "Which rule is broken",
+       "My fix"
+      ],
+      [
+       "Mon-Tue",
+       "Rule 1: strength back-to-back",
+       "Move Tuesday's to Thursday"
+      ],
+      [
+       "Wed-Thu",
+       "(rule)",
+       "(fix)"
+      ],
+      [
+       "Fri-Sat",
+       "(rule)",
+       "(fix)"
+      ],
+      [
+       "Sat-Sun",
+       "(rule)",
+       "(fix)"
+      ],
+      [
+       "Overall intensity",
+       "(rule)",
+       "(fix)"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Your action steps</strong>"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Transfer Worksheet 2.2 into your actual calendar with alerts.",
+      "Write the 10-minute fallback on a card and put it in the Zone.",
+      "Keep Worksheet 2.3 — you will meet this week again as JSON in Lab 8."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ch-lab-3-form-school-the-st",
+   "title": "Lab 3 — Form School: The Strength Six",
+   "blocks": [
+    {
+     "type": "table",
+     "rows": [
+      [
+       "KEY CONCEPTS — LAB 3 OBJECTIVES"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "<ul><li>Run a formal self-check for each of the Strength Six.</li><li>Diagnose four classic form faults from the field guide.</li><li>Write personal cue cards you will actually read mid-set.</li></ul>"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Form is a contract between you and your joints. This lab films, checks and corrects. Film one set from the side for each exercise, then run the checklist honestly. Slow-motion phone video counts as laboratory equipment here."
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Exercise 3.1 — Form-Check Checklists"
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Worksheet 3.1 — Self-check results (example row filled)</strong>"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Exercise",
+       "Checkpoints (all must pass)",
+       "Verdict"
+      ],
+      [
+       "Chair-to-Stand",
+       "Heels planted; knees track over toes; chest leads the hinge; tap, no collapse; glute squeeze at top",
+       "Pass — add 4-s descent next week"
+      ],
+      [
+       "Incline Push-Up",
+       "Straight head-to-heel line; elbows about 45 degrees; no sag; no chin-leading; full press",
+       "(verdict)"
+      ],
+      [
+       "Band Row",
+       "Flat hinge; shoulders down; blades squeezed 1 s; controlled return",
+       "(verdict)"
+      ],
+      [
+       "Glute Bridge",
+       "Heels drive; ribs braced; top line knees-hips-shoulders; no lumbar arch",
+       "(verdict)"
+      ],
+      [
+       "Dead Bug",
+       "Back flat on floor; slow exhale on reach; limbs never rush",
+       "(verdict)"
+      ],
+      [
+       "Split Squat",
+       "Front shin vertical; hips square; no knee collapse; light hand only",
+       "(verdict)"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Exercise 3.2 — Spot the Fault (Field Guide)"
+    },
+    {
+     "type": "paragraph",
+     "text": "Four frames from the video series show deliberate faults. For each: name the fault, name its risk, prescribe the fix. Answers are worked fully in the Answer Key."
+    },
+    {
+     "type": "image",
+     "src": "/content/books/html/img/companion-workbook-fig04.png",
+     "alt": ""
+    },
+    {
+     "type": "paragraph",
+     "text": "<em>Fault A — the knees have opinions.</em>"
+    },
+    {
+     "type": "image",
+     "src": "/content/books/html/img/companion-workbook-fig05.png",
+     "alt": ""
+    },
+    {
+     "type": "paragraph",
+     "text": "<em>Fault B — the hips lost the argument.</em>"
+    },
+    {
+     "type": "image",
+     "src": "/content/books/html/img/companion-workbook-fig06.png",
+     "alt": ""
+    },
+    {
+     "type": "paragraph",
+     "text": "<em>Fault C — arching is not height.</em>"
+    },
+    {
+     "type": "image",
+     "src": "/content/books/html/img/companion-workbook-fig07.png",
+     "alt": ""
+    },
+    {
+     "type": "paragraph",
+     "text": "<em>Fault D — the floor referee has a ruling.</em>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Worksheet 3.2 — Fault log (example row filled)</strong>"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Frame",
+       "Fault",
+       "Risk",
+       "Fix"
+      ],
+      [
+       "A",
+       "Knees caving inward",
+       "Knee ligament stress over time",
+       "Feet slightly wider; cue: spread the floor"
+      ],
+      [
+       "B",
+       "(fault)",
+       "(risk)",
+       "(fix)"
+      ],
+      [
+       "C",
+       "(fault)",
+       "(risk)",
+       "(fix)"
+      ],
+      [
+       "D",
+       "(fault)",
+       "(risk)",
+       "(fix)"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Exercise 3.3 — My Cue Cards"
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Worksheet 3.3 — Cue cards for the Zone wall</strong>"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Exercise",
+       "My three-word cue",
+       "My trap to avoid"
+      ],
+      [
+       "Glute Bridge",
+       "Heels, ribs, line",
+       "Arching at the top"
+      ],
+      [
+       "Chair-to-Stand",
+       "(cue)",
+       "(trap)"
+      ],
+      [
+       "Incline Push-Up",
+       "(cue)",
+       "(trap)"
+      ],
+      [
+       "Band Row",
+       "(cue)",
+       "(trap)"
+      ],
+      [
+       "Dead Bug",
+       "(cue)",
+       "(trap)"
+      ],
+      [
+       "Split Squat",
+       "(cue)",
+       "(trap)"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Your action steps</strong>"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Film all six this week; one set each is enough.",
+      "Fix any FAIL with its regression and re-film next session.",
+      "Write cue cards on cards; tape them at eye height in the Zone."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ch-lab-4-cardio-flow-combat",
+   "title": "Lab 4 — Cardio, Flow & Combat Calibration",
+   "blocks": [
+    {
+     "type": "table",
+     "rows": [
+      [
+       "KEY CONCEPTS — LAB 4 OBJECTIVES"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "<ul><li>Calibrate your Talk Test by feel instead of gadgets.</li><li>Audit a real week against the 80/20 rule.</li><li>Build one kickboxing round with safe, sharp technique.</li></ul>"
+      ]
+     ]
+    },
+    {
+     "type": "image",
+     "src": "/content/books/html/img/companion-workbook-fig08.png",
+     "alt": ""
+    },
+    {
+     "type": "paragraph",
+     "text": "<em>Rounds build character; guards save elbows.</em>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Exercise 4.1 — Talk Test Calibration"
+    },
+    {
+     "type": "paragraph",
+     "text": "On three different efforts this week — a walk, a jog or cardio circuit, and one hard interval — speak a sentence aloud at the same point each time. Record what you said, how it felt, and the zone you were in."
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Worksheet 4.1 — Calibration log (example row filled)</strong>"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Session",
+       "Sentence spoken?",
+       "My zone",
+       "Notes"
+      ],
+      [
+       "Evening walk",
+       "Full sentence easily",
+       "Easy",
+       "Nose breathing the whole way"
+      ],
+      [
+       "(cardio session)",
+       "(sentence spoken?)",
+       "(zone)",
+       "(notes)"
+      ],
+      [
+       "(cardio session)",
+       "(sentence spoken?)",
+       "(zone)",
+       "(notes)"
+      ],
+      [
+       "(cardio session)",
+       "(sentence spoken?)",
+       "(zone)",
+       "(notes)"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Exercise 4.2 — The 80/20 Week Audit"
+    },
+    {
+     "type": "paragraph",
+     "text": "Take last week's sessions. Compute total minutes, hard minutes, and the hard share. The planner warns above 25 percent; the book's target is about 20. Show your arithmetic, then prescribe one change."
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Worksheet 4.2 — Audit (example row filled)</strong>"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Session",
+       "Minutes",
+       "Easy or hard"
+      ],
+      [
+       "Mon strength A",
+       "40",
+       "easy"
+      ],
+      [
+       "(session)",
+       "(minutes)",
+       "(easy or hard)"
+      ],
+      [
+       "(session)",
+       "(minutes)",
+       "(easy or hard)"
+      ],
+      [
+       "(session)",
+       "(minutes)",
+       "(easy or hard)"
+      ],
+      [
+       "TOTAL",
+       "(sum)",
+       "(hard share percent)"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "My one change to move toward 80/20:"
+    },
+    {
+     "type": "paragraph",
+     "text": "<em>(write the change — regression, swap, or volume cut — and why)</em>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Exercise 4.3 — Build One Safe Kickboxing Round"
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Worksheet 4.3 — My 3-minute round</strong>"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Segment",
+       "Combination",
+       "Safety cue I will honour"
+      ],
+      [
+       "0:00-1:00",
+       "Jab-cross rhythm, light footwork",
+       "Guard hand returns every punch"
+      ],
+      [
+       "1:00-2:00",
+       "(combination)",
+       "(safety cue)"
+      ],
+      [
+       "2:00-3:00",
+       "(combination)",
+       "(safety cue)"
+      ],
+      [
+       "Finisher",
+       "(combination)",
+       "(safety cue)"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Your action steps</strong>"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Say one sentence aloud in every cardio session this week.",
+      "Recompute your hard share after your one change.",
+      "Shadow the round you built, at 70 percent speed, twice."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ch-lab-5-fuel-sleep-enginee",
+   "title": "Lab 5 — Fuel & Sleep Engineering",
+   "blocks": [
+    {
+     "type": "table",
+     "rows": [
+      [
+       "KEY CONCEPTS — LAB 5 OBJECTIVES"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "<ul><li>Compute protein targets for three real cases, by hand and by CLI.</li><li>Design a plate-method day for your own life.</li><li>Build a sleep routine you can run on your worst week.</li></ul>"
+      ]
+     ]
+    },
+    {
+     "type": "image",
+     "src": "/content/books/html/img/companion-workbook-fig09.png",
+     "alt": ""
+    },
+    {
+     "type": "paragraph",
+     "text": "<em>The advisory board reconvenes for Lab 5.</em>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Exercise 5.1 — Protein Target Drills"
+    },
+    {
+     "type": "paragraph",
+     "text": "Use the quick method (lb / 2.2 x 1.4 for a midpoint check) and the calculator's rules: grams per kilogram 1.2-1.6 (floor raised to 1.4 for fat-loss and strength-gain goals), rounded to the nearest 5 g. Verify your answers with the planner CLI: planner protein --weight N --unit kg|lb --goal G. Full worked solutions in the Answer Key."
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Worksheet 5.1 — Drills (example row filled)</strong>"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Case",
+       "My daily range",
+       "My per-meal aim",
+       "CLI agrees?"
+      ],
+      [
+       "59 kg, maintain, 3 meals",
+       "70-95 g",
+       "25 g",
+       "(yes/no)"
+      ],
+      [
+       "82 kg, fat-loss, 4 meals",
+       "(range)",
+       "(per meal)",
+       "(yes/no)"
+      ],
+      [
+       "160 lb, strength-gain, 3 meals",
+       "(range)",
+       "(per meal)",
+       "(yes/no)"
+      ],
+      [
+       "Your own numbers",
+       "(range)",
+       "(per meal)",
+       "(yes/no)"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Exercise 5.2 — Design a Protein-Forward Day"
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Worksheet 5.2 — Tomorrow, designed (example row filled)</strong>"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Meal",
+       "Protein anchor",
+       "Rough grams",
+       "Fibre partner"
+      ],
+      [
+       "Breakfast",
+       "Greek yogurt + chia + berries",
+       "~25 g",
+       "Berries"
+      ],
+      [
+       "Lunch",
+       "(anchor)",
+       "(grams)",
+       "(fibre)"
+      ],
+      [
+       "Dinner",
+       "(anchor)",
+       "(grams)",
+       "(fibre)"
+      ],
+      [
+       "Snack",
+       "(anchor)",
+       "(grams)",
+       "(fibre)"
+      ],
+      [
+       "Pre-workout",
+       "(light carb, on HIIT days)",
+       "-",
+       "-"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Exercise 5.3 — The Sleep Routine Builder"
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Worksheet 5.3 — My routine (example row filled)</strong>"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Slot",
+       "What I will do",
+       "Why (from Chapter 8)"
+      ],
+      [
+       "Fixed wake time",
+       "07:00 every day, weekends included",
+       "Anchors the circadian rhythm; bedtime follows"
+      ],
+      [
+       "Caffeine cut-off",
+       "(my time)",
+       "(rule it applies)"
+      ],
+      [
+       "Final hour",
+       "(activity)",
+       "(rule it applies)"
+      ],
+      [
+       "Bedroom",
+       "(temperature/darkness)",
+       "(rule it applies)"
+      ],
+      [
+       "Wind-down",
+       "(evening stretch / reading)",
+       "(rule it applies)"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Your action steps</strong>"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Run the three CLI checks and reconcile any mismatch with the Answer Key.",
+      "Execute Worksheet 5.2 tomorrow — one designed day before designing a week.",
+      "Run the sleep routine for seven nights; log wake-ups in the margin."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ch-lab-6-consistency-engine",
+   "title": "Lab 6 — Consistency Engineering & Plateau Debugging",
+   "blocks": [
+    {
+     "type": "table",
+     "rows": [
+      [
+       "KEY CONCEPTS — LAB 6 OBJECTIVES"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "<ul><li>Install your four habit levers in writing.</li><li>Diagnose a stalled program with the plateau flow.</li><li>Design travel minimums before the trip, not during the panic.</li></ul>"
+      ]
+     ]
+    },
+    {
+     "type": "image",
+     "src": "/content/books/html/img/companion-workbook-fig10.png",
+     "alt": ""
+    },
+    {
+     "type": "paragraph",
+     "text": "<em>Stickers are a lagging indicator. The levers are the leading one.</em>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Exercise 6.1 — Install the Four Levers"
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Worksheet 6.1 — My habit system (example row filled)</strong>"
+    },
+    {
+     "type": "callout",
+     "title": "Key concepts",
+     "entries": [
+      {
+       "q": "Lever",
+       "a": "My implementation"
+      },
+      {
+       "q": "Cue",
+       "a": "After I pour my morning coffee, I do the mobility flow"
+      },
+      {
+       "q": "Routine (tiny start)",
+       "a": "(my two-minute version)"
+      },
+      {
+       "q": "Identity",
+       "a": "(my sentence: I am someone who...)"
+      },
+      {
+       "q": "Environment",
+       "a": "(what I will move, lay out, or delete)"
+      },
+      {
+       "q": "Fallback",
+       "a": "(my pre-decided 10-minute version)"
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Exercise 6.2 — Plateau Debugging Flow"
+    },
+    {
+     "type": "paragraph",
+     "text": "Case: twelve honest weeks. Strength numbers flat for four weeks, sleep is 6.5 hours, protein not tracked, hard share 30 percent. Work the diagnostic table from Chapter 9: list the two most likely causes in priority order and the single variable you would change first."
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Worksheet 6.2 — Diagnosis</strong>"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Clue",
+       "Points to",
+       "Priority fix (one variable)"
+      ],
+      [
+       "Flat strength + flat sleep",
+       "Recovery debt",
+       "Protect 7-8 h sleep for 14 days before touching volume"
+      ],
+      [
+       "(clue 2)",
+       "(points to)",
+       "(fix)"
+      ],
+      [
+       "(clue 3)",
+       "(points to)",
+       "(fix)"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Exercise 6.3 — Travel Minimums"
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Worksheet 6.4 — Next trip, pre-decided</strong>"
+    },
+    {
+     "type": "callout",
+     "title": "Key concepts",
+     "entries": [
+      {
+       "q": "Item",
+       "a": "My plan"
+      },
+      {
+       "q": "In the bag",
+       "a": "Resistance band; skip-proof hotel-room plan on phone"
+      },
+      {
+       "q": "Daily floor",
+       "a": "(my two non-negotiable minutes)"
+      },
+      {
+       "q": "Walk anchor",
+       "a": "(when and where)"
+      },
+      {
+       "q": "Protein breakfast",
+       "a": "(my hotel/breakfast pick)"
+      },
+      {
+       "q": "Never-miss-twice rule",
+       "a": "(my second-day guarantee)"
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Your action steps</strong>"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Write the levers where you will see them at the decision moment.",
+      "Run the plateau flow on your own last four weeks — one variable only.",
+      "Pack the band today, even with no trip booked yet."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ch-lab-7-the-singapore-play",
+   "title": "Lab 7 — The Singapore Playbook",
+   "blocks": [
+    {
+     "type": "table",
+     "rows": [
+      [
+       "KEY CONCEPTS — LAB 7 OBJECTIVES"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "<ul><li>Match two MOVE IT formats to your current recovery budget.</li><li>Build a two-week trial with a rain-proof backup.</li><li>Connect Healthy 365 tracking to your own leading indicators.</li></ul>"
+      ]
+     ]
+    },
+    {
+     "type": "image",
+     "src": "/content/books/html/img/companion-workbook-fig11.png",
+     "alt": ""
+    },
+    {
+     "type": "paragraph",
+     "text": "<em>Free, coach-led, islandwide — the only cost is showing up.</em>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Exercise 7.1 — Format Matching"
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Worksheet 7.1 — Match formats to my week (example row filled)</strong>"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "My condition this week",
+       "Format I choose",
+       "Why"
+      ],
+      [
+       "Slept poorly, work stress high",
+       "Mind-body class (yoga)",
+       "Match format to recovery, not ambition"
+      ],
+      [
+       "(my condition)",
+       "(format)",
+       "(why)"
+      ],
+      [
+       "(my condition)",
+       "(format)",
+       "(why)"
+      ],
+      [
+       "(my condition)",
+       "(format)",
+       "(why)"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Exercise 7.2 — The Two-Week Trial Plan"
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Worksheet 7.2 — Trial design</strong>"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Slot",
+       "Primary class",
+       "Backup (covered venue)"
+      ],
+      [
+       "Tue 19:00",
+       "Quick HIIT at community club",
+       "Mall workout, same evening"
+      ],
+      [
+       "Slot 2",
+       "(class)",
+       "(backup)"
+      ],
+      [
+       "Review questions",
+       "(what I will ask after two weeks)",
+       "-"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Your action steps</strong>"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Install Healthy 365 and set booking-window reminders.",
+      "Book Slot 1 and Slot 2 with backups before the week starts.",
+      "After each class log RPE and one qualitative note — patterns need four to six weeks."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ch-lab-8-capstone-your-4-we",
+   "title": "Lab 8 — Capstone: Your 4-Week Plan & the Planner Bridge",
+   "blocks": [
+    {
+     "type": "table",
+     "rows": [
+      [
+       "KEY CONCEPTS — LAB 8 OBJECTIVES"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "<ul><li>Assemble a full four-week progression from everything you have built.</li><li>Re-test your Lab 1 baselines and interpret the deltas.</li><li>Encode your week as JSON and let the planner validator judge it.</li></ul>"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Exercise 8.1 — The Four-Week Progression"
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Worksheet 8.1 — My arc</strong>"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Week",
+       "Strength days",
+       "Cardio minutes",
+       "Mobility days",
+       "My focus"
+      ],
+      [
+       "1",
+       "2",
+       "60",
+       "3",
+       "Form first, regressions welcome"
+      ],
+      [
+       "2",
+       "(days)",
+       "(minutes)",
+       "(days)",
+       "(focus)"
+      ],
+      [
+       "3",
+       "(days)",
+       "(minutes)",
+       "(days)",
+       "(focus)"
+      ],
+      [
+       "4",
+       "(days)",
+       "(minutes)",
+       "(days)",
+       "Deload — lighter intensity"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Exercise 8.2 — Baseline Re-Test"
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Worksheet 8.2 — Then and now</strong>"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Test",
+       "Lab 1 baseline",
+       "Now",
+       "Verdict"
+      ],
+      [
+       "Chair-to-Stand (45 s)",
+       "14 reps",
+       "18 reps",
+       "Progress — add hover pause"
+      ],
+      [
+       "Incline Push-Up",
+       "(reps)",
+       "(reps)",
+       "(verdict)"
+      ],
+      [
+       "Glute Bridge hold",
+       "(seconds)",
+       "(seconds)",
+       "(verdict)"
+      ],
+      [
+       "Single-Leg Stance",
+       "(seconds)",
+       "(seconds)",
+       "(verdict)"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Exercise 8.3 — The Planner Bridge (Optional, Recommended)"
+    },
+    {
+     "type": "paragraph",
+     "text": "Encode your Worksheet 8.1 first week as a WeekPlan JSON file, then run the validator. In the tutorials folder: cd tutorials/planner && npm run cli -- validate --plan my-week.json. The Answer Key shows a broken plan, its findings, and the repaired version side by side."
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "my-week.json — the shape to fill in json"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "{ \"name\": \"My Week — Lab 8\", \"sessions\": [ { \"day\": \"Mon\", \"title\": \"Full-Body Strength A\", \"discipline\": \"strength\", \"minutes\": 40, \"intensity\": \"easy\" } // ...one object per session, Mon through Sun ]}"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Checklist for the validator handshake: exit code 0, no ERROR findings, warnings either fixed or consciously accepted with a written reason, and your hard share under 25 percent. A week that passes your own validator is a week your future self cannot argue with."
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Your action steps</strong>"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Complete Worksheets 8.1 and 8.2 — the four-week arc and the re-test.",
+      "Encode the week, run the validator, and reconcile every finding.",
+      "Schedule the next deload week and the next baseline re-test now."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ch-answer-key-complete-work",
+   "title": "Answer Key — Complete Worked Answers",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Everything below is the full solution set. Where a worksheet has personal answers, the key provides the model answer the labs are designed to train."
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Lab 1 — Answers"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>1.1 Zone audit:</strong> PASS requires all six checkpoints. The two most common fails are the sliding chair (fix: press against a wall or choose another chair) and the invisible Zone (fix: relocate to a walked path). An audit is complete only when every FIX line has an action and a date.",
+      "<strong>1.2 Baselines:</strong> Any honest number works; what matters is that the version is recorded. Regression versions are valid baselines — progress four weeks later can be the same reps at a harder version. A left-right difference larger than about 20 percent on the Single-Leg Stance suggests prioritising unilateral work (split squats, single-leg bridges) in Month 1.",
+      "<strong>1.3 Traffic lights:</strong> Model answer: muscle burn = green = continue; end-range pinch = yellow = shorten range or regress; sharp, catching or radiating pain = red = stop the movement and seek advice if it persists. If you classified soreness that alters your gait as green, revisit Table 1.2 — gait change is a yellow flag at minimum."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Lab 2 — Answers"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>2.1 Rules in my words:</strong> Rule 1 — strength days are non-consecutive (2-3 per week, Mon/Thu/Sat pattern). Rule 2 — cardio can be daily, but hard intervals never land on consecutive days. Rule 3 — balance gets 3+ small touches per week, ideally daily-ish. Rule 4 — rest is training: 1-2 rest days, and never two full rest days in a row while strength training.",
+      "<strong>2.2 My week:</strong> passes if strength days never touch; at most two hard sessions and never adjacent; at least one yoga/mobility session; exactly one full rest day (or two separated ones); and a 10-minute fallback written for every strength day.",
+      "<strong>2.3 Broken week, repaired:</strong> Faults — Mon/Tue strength back-to-back (Rule 1); Wed/Thu HIIT back-to-back (Rule 2, E_HIIT_CONSECUTIVE); Fri/Sat two full rests (Rule 4); Sunday strength after a two-rest pair leaves one strength day only (2-3 needed) and hard share likely above 25 percent (Rule 80/20). Repair: Mon strength; Tue easy walk + mobility; Wed HIIT; Thu easy yoga; Fri strength; Sat easy walk or family activity; Sun strength. Result: three non-consecutive strength days, one HIIT, hard share under 20 percent, no double rests."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Lab 3 — Answers"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>3.1 Checklists:</strong> the six checkpoint strings in Worksheet 3.1 are the pass criteria; a FAIL means run that exercise's regression for a week. The most common first-week fails: sagging hips on incline push-ups and an arched top on glute bridges.",
+      "<strong>3.2 Spot the Fault:</strong> Fault A — knees caving inward (valgus) on the chair squat; risk: cumulative knee ligament stress; fix: set feet slightly wider, cue spread the floor, and strengthen glute medius via skater steps. Fault B — sagging hips on the counter push-up; risk: lumbar extension strain and lost pec/lat tension; fix: shorten range, re-brace ribs, cue: belt buckle to ribs. Fault C — over-arched glute bridge top; risk: lumbar facet irritation, hamstrings bypassed; fix: lower an inch, squeeze glutes not spine, cue: ribs down. Fault D — lower back lifting off the floor in the dead bug; risk: lumbar extension under limb load; fix: shorten the reach, exhale fully as limbs extend, cue: back glued to mat.",
+      "<strong>3.3 Cue cards:</strong> model cards — Chair-to-Stand: hips back, chest proud, tap. Incline Push-Up: one line, forty-five, press. Band Row: hinge flat, squeeze one. Dead Bug: ribs down, slow reach. Split Squat: tall, vertical shin, square hips. A good cue is short enough to say mid-rep."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Lab 4 — Answers"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>4.1 Talk Test:</strong> full sentences = easy (Zone 2 base); a few words per breath = moderate; single words = vigorous. If your intended-easy session failed the sentence test, slow the pace or shorten it — the audit below depends on honest labels.",
+      "<strong>4.2 80/20 audit:</strong> model week — 260 total minutes, 75 hard, share 28.8 percent: above the planner's 25 percent warning line and the book's 20 percent target. Fix (choose one): convert the second HIIT session to a brisk walk (new share 19.2 percent), or demote a hard strength session's intensity. Never fix it by adding easy minutes to a week that is already full — subtract hard minutes first.",
+      "<strong>4.3 Round:</strong> any order works if every segment names a safety cue: guard hand returns on punches; elbows never snap to lockout; knees stay soft on footwork; sharp exhale on strikes; the finisher ends with a guard reset, not a pose."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Lab 5 — Answers"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>5.1 Protein drills (planner rounding to nearest 5 g):</strong> 59 kg maintain, 3 meals: min = 59 x 1.2 = 70.8, rounds to 70 g; max = 59 x 1.6 = 94.4, rounds to 95 g; per meal = midpoint 82.6 / 3 = 27.5, rounds to 25 g. (The printed Table 7.1 gives the practical guide 75-95 g; the calculator is exact to 5 g — both are correct, the table rounds for reading, the code rounds for arithmetic.) 82 kg fat-loss, 4 meals: min = 82 x 1.4 = 114.8, rounds to 115 g; max = 82 x 1.6 = 131.2, rounds to 130 g; per meal = 123 / 4 = 30.75, rounds to 30 g. 160 lb strength-gain, 3 meals: 160 / 2.2046 = 72.57 kg; min = 72.57 x 1.4 = 101.6, rounds to 100 g; max = 116.1, rounds to 115 g; per meal = 108.85 / 3 = 36.3, rounds to 35 g. Your own row must match the CLI exactly; if it does not, check the unit flag first.",
+      "<strong>5.2 Designed day:</strong> model day — breakfast: Greek yogurt bowl with berries and chia (~25 g); lunch: tuna-chickpea wrap with salad (~30 g); dinner: baked salmon, potatoes, broccoli (~35 g); snack: cottage cheese (~15 g); pre-workout (HIIT days): a banana 45-90 minutes before. Rough total: ~105 g — on target for a 73 kg trainee.",
+      "<strong>5.3 Sleep routine:</strong> any plan that fixes the wake time first, sets a caffeine cut-off 8-10 hours before bed, dims screens in the final hour, keeps the bedroom cool and dark (15-19 C), and swaps the last scroll for the evening de-stress stretch. If you scheduled a hard session within two hours of bedtime, move it — fragmentation loves late HIIT."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Lab 6 — Answers"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>6.1 Levers:</strong> model answers — Cue: after coffee, mobility flow. Tiny routine: two minutes counts. Identity: I am someone who trains for life. Environment: mat unrolled the night before; fallback card on the wall. A lever is installed only if it happens without a decision.",
+      "<strong>6.2 Plateau case:</strong> clues — flat strength for four weeks, sleep 6.5 h, protein untracked, hard share 30 percent. Priority one: recovery debt (sleep below 7-8 h suppresses the adaptation you are paying training for). Priority two: intensity distribution above the 80/20 line. Single-variable fix: protect sleep for 14 days (and audit protein in parallel only if unchanged after two weeks — one variable at a time for changeable causes, sleep first because it gates everything).",
+      "<strong>6.3 Travel:</strong> model — daily floor: 2-minute mobility after brushing teeth; walk anchor: 10 minutes after lunch; protein breakfast: eggs or yogurt cup; never-miss-twice: the second consecutive missed slot automatically becomes the 10-minute hotel routine, scheduled the night before."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Lab 7 — Answers"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>7.1 Format matching:</strong> poor sleep or high stress picks mind-body; rested weeks can host Quick HIIT; monsoon season keeps one covered option; a strength gap means the self-directed Chapter 3 session stays on the calendar no matter how many classes you book.",
+      "<strong>7.2 Trial:</strong> two fixed slots with covered backups and two review questions (which format did I look forward to? which venue was easiest to reach?). Success after two weeks = you doubled down on one format willingly."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Lab 8 — Answers"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>8.1 Progression:</strong> Week 1 mirrors the example; Week 2 adds one rep per set; Week 3 introduces one progression variation and a third strength or circuit session; Week 4 keeps the rhythm and cuts volume 30-40 percent. Any plan that pulls two levers in the same week fails the exercise.",
+      "<strong>8.2 Re-test:</strong> verdicts — more reps or seconds at the same version = progress; same numbers at a harder version = progress; worse numbers = check sleep and protein before touching the plan; large left-right gaps widen the unilateral quota.",
+      "<strong>8.3 Planner bridge:</strong> the broken plan in the key (strength Mon+Tue, HIIT Wed+Thu, hard share 96 percent, no mobility) returns E_STRENGTH_CONSECUTIVE twice, E_HIIT_CONSECUTIVE, W_TWO_RESTS_IN_A_ROW, W_TOO_MUCH_HARD and W_NO_MOBILITY, exit code 1. The repaired plan — strength Mon/Thu/Sat, easy walks Tue/Thu, HIIT Fri, yoga Sun, hard share 12 percent — exits 0 with at most an I_AEROBIC_BUILDUP info. Accept warnings only with a written reason; fix errors always."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ch-self-assessment-rubrics",
+   "title": "Self-Assessment Rubrics",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Score yourself honestly at the end of Weeks 1, 4 and 12. Three or more rows in the left column is a signal to slow down and rebuild the boring parts — that is where the durability lives."
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Table R.1 — Form rubric</strong>"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Emerging",
+       "Solid",
+       "Teachable"
+      ],
+      [
+       "Regressions chosen by feel; faults discovered late",
+       "Checklists run weekly; regressions chosen by data",
+       "Faults spotted in others; cues written and used"
+      ],
+      [
+       "Films skipped when tired",
+       "One film per exercise per month",
+       "Film, check, fix loop is automatic"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Table R.2 — Programming rubric</strong>"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Emerging",
+       "Solid",
+       "Teachable"
+      ],
+      [
+       "Strength days drift; two rests in a row common",
+       "Four scheduling rules hold most weeks",
+       "Validator passes; deloads pre-scheduled"
+      ],
+      [
+       "Fallback invented on the day",
+       "Fallback card exists in the Zone",
+       "Fallback used twice this quarter and proud of it"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<strong>Table R.3 — Fuel & recovery rubric</strong>"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "Emerging",
+       "Solid",
+       "Teachable"
+      ],
+      [
+       "Protein guessed; wake time floating",
+       "Daily range known; wake time mostly fixed",
+       "Per-meal anchors automatic; sleep debt rare"
+      ],
+      [
+       "Deload skipped when feeling good",
+       "Deloads every 4-6 weeks",
+       "Traffic lights trusted over ego"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Wherever this rubric lands you, the next step is the same: pick the lowest row, find its lab, repeat it. The workbook is cyclical by design — baselines, plans, form, fuel, consistency, and back to baselines."
+    }
+   ]
+  }
+ ]
+}
